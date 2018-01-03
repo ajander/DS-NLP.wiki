@@ -1,0 +1,1 @@
+My attempt to implement fastText as described in A. Joulin, E. Grave, P. Bojanowski, T. Mikolov, [_Bag of Tricks for Efficient Text Classification_](https://arxiv.org/abs/1607.01759).
