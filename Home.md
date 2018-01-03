@@ -1,1 +1,1 @@
-[link here](https://github.com/ajander/NLP/folder/newpage)`/Home/newpage`Welcome to the NLP wiki!
+[link here](page1)`/Home/newpage`Welcome to the NLP wiki!
