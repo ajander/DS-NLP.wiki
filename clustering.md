@@ -27,3 +27,6 @@ A dendrogram is a way of visualizing the clusters at each step; it is a sequence
 
 **K-means**
 
+## Recent Approaches
+
+Hierarchical Attention Networks - Achieve good results for document classification
