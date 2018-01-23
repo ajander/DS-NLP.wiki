@@ -50,3 +50,11 @@ Selecting event propositions: Decided a proposition could fit an event if it con
 
 Basically, their method is semantic role labeling followed by some filtering rules.
 
+**[Comparable Study of Event Extraction in Newswire and Biomedical
+Domains](https://www.aclweb.org/anthology/C14-1214)**
+
+An event usually consists of a trigger and an argument.
+* trigger - typically a verb or nominalized verb  that denotes the presence of the event
+* argument - usually entities (arguments are assigned semantic roles that characterise their contribution towards the event
+description)
+
