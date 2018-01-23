@@ -9,5 +9,7 @@ Papers cover:
 * Question 2: How can events be modeled and represented? 
     * Example: [LODE, An Ontology for Linking Open Descriptions of Events](http://linkedevents.org/ontology/)
 
-### "An Overview of Event Extraction from Text"
+**"An Overview of Event Extraction from Text"**
+
+
 
