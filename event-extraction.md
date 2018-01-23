@@ -46,3 +46,5 @@ Frame semantics - assumes the meaning of a sentence is represented by a set of p
 
 Python library for SRL? Maybe. Also found [SENNA](http://ronan.collobert.com/senna/), a C library with SRL and other NLP tasks. All the Python libraries seem to be trying to mimic or build on this.
 
+Selecting event propositions: Decided a proposition could fit an event if it contained a date, a place, and an agent.
+
