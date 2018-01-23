@@ -27,8 +27,12 @@ Hybrid event extraction - most frequent and usually most successful
 * Bootstrap a weakly supervised pattern learning algorithm
 with clusters
 
-
 Note: Extracted events can be used to populate a knowledge base
+
+**Using Semantic Role Labeling to Extract Events from
+Wikipedia**
+
+
 
 
 
