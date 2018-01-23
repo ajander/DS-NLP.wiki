@@ -34,6 +34,8 @@ Note: Extracted events can be used to populate a knowledge base
 **Using Semantic Role Labeling to Extract Events from
 Wikipedia**
 
+Has a [SPARQL endpoint](http://semantica.cs.lth.se/event.html) you can use to demo their event extractor
+
 
 
 
