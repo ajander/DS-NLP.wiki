@@ -11,5 +11,15 @@ Papers cover:
 
 **"An Overview of Event Extraction from Text"**
 
+Data-driven approaches vs. knowledge-driven methods (I'm interested in the former)
+
+Data-driven event extraction
+* Hierarchical clustering
+* Weighted undirected bipartite graphs & clustering
+* Support vector machines
+
+Knowledge-driven event extraction
+
+
 
 
