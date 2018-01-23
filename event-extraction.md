@@ -36,7 +36,11 @@ Wikipedia**
 
 Has a [SPARQL endpoint](http://semantica.cs.lth.se/event.html) you can use to demo their event extractor
 
-
+System architecture:
+1. Semantic parsing using semantic role labeling (SRL). Uses a parsing module called Athena. Extracts predicate-argument structures (often called __propositions__ - these are what we want to extract)
+2. Argument identification. Associates the proposition with a restricted set of VerbNet roles. (What does this mean?)
+3. Disambiguation and linking of the time and location phrases to external resources
+4. Mapping the structures to the LODE event model.
 
 
 
