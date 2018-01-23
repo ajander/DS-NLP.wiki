@@ -2,6 +2,8 @@
 
 #### [DeRiVE 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)
 
+This is a collection of papers about event extraction in relation to the semantic web.
+
 A dataset with events (ontology-based): [datahub.io](https://old.datahub.io/dataset/event-media)
 
 Papers cover:
