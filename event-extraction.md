@@ -13,7 +13,7 @@ Papers cover:
 
 **"An Overview of Event Extraction from Text"**
 
-Data-driven approaches vs. knowledge-driven methods (I'm interested in the former)
+Data-driven approaches vs. knowledge-driven methods
 
 Data-driven event extraction
 * Hierarchical clustering
