@@ -19,6 +19,16 @@ Data-driven event extraction
 * Support vector machines
 
 Knowledge-driven event extraction
+* Uses predefined or discovered linguistic patterns - either lexico-syntactic or lexico-semantic
+
+Hybrid event extraction - most frequent and usually most successful
+* Pattern-based algorithms with instance bootstrapping or initial clustering
+* Lexico-sytactic patterns with conditional random fiels (depicted an undirected graphs)
+* Bootstrap a weakly supervised pattern learning algorithm
+with clusters
+
+
+Note: Extracted events can be used to populate a knowledge base
 
 
 
