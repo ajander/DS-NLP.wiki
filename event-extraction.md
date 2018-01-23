@@ -48,3 +48,5 @@ Python library for SRL? Maybe. Also found [SENNA](http://ronan.collobert.com/sen
 
 Selecting event propositions: Decided a proposition could fit an event if it contained a date, a place, and an agent.
 
+Basically, their method is semantic role labeling followed by some filtering rules.
+
