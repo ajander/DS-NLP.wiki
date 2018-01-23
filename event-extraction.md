@@ -42,6 +42,7 @@ System architecture:
 3. Disambiguation and linking of the time and location phrases to external resources
 4. Mapping the structures to the LODE event model.
 
+Frame semantics - assumes the meaning of a sentence is represented by a set of predicates and arguments. Framenet and Propbank applied this theory to annotate corpora. (Are there tools that I can use to similarly annotate my own corpus?)
 
-
+Python library for SRL? Maybe. Also found [SENNA](http://ronan.collobert.com/senna/), a C library with SRL and other NLP tasks. All the Python libraries seem to be trying to mimic or build on this.
 
