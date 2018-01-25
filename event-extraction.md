@@ -6,6 +6,26 @@ This is the paper I'm presenting in Journal Club.
 
 **[REES: A Large-Scale Relation and Event Extraction System, 2000](https://www.aclweb.org/anthology/A/A00/A00-1011.pdf)**
 
+Step 1: Developed ontology of events across many domains - political, financial, etc.
+
+At the time of writing, REES handled 100 different types of relations (39) and events (61). Relations are, e.g., place-type, place-country, artifact-descriptor, artifact-name, org-nationality, org-founder, person-honorific, person-age, person-type, etc. Events cover domains of vehicle, transaction, personnel change, business, crime, financial, political, conflict, family.
+
+System architecture:
+* tagging
+* co-reference resolution
+* template generation
+
+Tagging is pattern-based. Name tagger, noun phrase (NP) tagger, and Event tagger. 
+
+NP tagger recognizes non-recursive base noun phrase (BNP, see Ramshaw and Marcus 1995), complex NPs for person, org, location, and artifact. Also store relations that are part of the NP at this point.
+
+Event tagger uses lexicon-driven, syntactically-based generic patterns. Example pattern: 
+```
+{org/loc/person/artifact - subject} {"attack" - verb} {org/loc/person/artifact - direct object} "with" {weapon}
+```
+Can add new events by changing the verb.
+
+
 **[The stages of event extraction, 2006](https://github.com/ajander/NLP/blob/master/The%20stages%20of%20event%20extraction.pdf)**
 
 **[Using Document Level Cross-Event Inference, 2010](https://github.com/ajander/NLP/blob/master/Using%20Document%20Level%20Cross-Event%20Inference.pdf)**
