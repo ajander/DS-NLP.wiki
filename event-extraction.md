@@ -69,6 +69,28 @@ Features used for anchor identification:
 * Dependency features: if a dependent, then the label of the relation is used as well as the dependency head word, its POS tag, and its entity type
 * Related entity features: number of dependents of candidate word that are entities, labels of dependency relationss, etc...
 
+Nearest neighbor classifier (TiMBL) had better accuracy for this stage (on the multi-class).
+
+**Argument identification**
+
+A pair classification task: An event mention and entity/timex/value mention in same sentence form a single classification instance.
+
+Features used for argument identification:
+* anchor word of event mention: full, lowercase, POS tag, depth in parse tree
+* event type
+* constituent head word of entity mention: full, lowercase, POS tag, depth in parse tree
+* determiner of entity mention
+* entity type and mention type (name/pronoun/other NP)
+* dependency path between anchor word and constituent head word of entity mention: expressed as sequence of labels, of words, and of POS tags
+
+Achieved ~82% accuracy, with maximum entropy classifier (MegaM).
+
+**Attribute assignment**
+
+**Event coreference**
+
+Need to look at this more...
+
 **[Using Document Level Cross-Event Inference, 2010](https://github.com/ajander/NLP/blob/master/Using%20Document%20Level%20Cross-Event%20Inference.pdf)**
 
 **[DeRiVE, 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
