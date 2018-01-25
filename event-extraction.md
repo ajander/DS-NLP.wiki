@@ -1,6 +1,10 @@
 ## Event Extraction
 
-#### [DeRiVE 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)
+**[Joint Extraction of Events and Entities within a Document Context, 2016](https://www.cs.cmu.edu/~bishan/papers/joint_event_naacl16.pdf)**
+
+This is the paper I'm presenting in Journal Club.
+
+**[DeRiVE 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
 
 This is a collection of papers about event extraction in relation to the semantic web.
 
