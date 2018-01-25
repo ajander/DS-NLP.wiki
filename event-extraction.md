@@ -31,8 +31,8 @@ with clusters
 
 Note: Extracted events can be used to populate a knowledge base
 
-**Using Semantic Role Labeling to Extract Events from
-Wikipedia**
+**"Using Semantic Role Labeling to Extract Events from
+Wikipedia"**
 
 Has a [SPARQL endpoint](http://semantica.cs.lth.se/event.html) you can use to demo their event extractor
 
@@ -57,4 +57,6 @@ An event usually consists of a trigger and an argument.
 * trigger - typically a verb or nominalized verb  that denotes the presence of the event
 * argument - usually entities (arguments are assigned semantic roles that characterise their contribution towards the event
 description)
+
+**[Event Extraction as Dependency Parsing, 2011](https://nlp.stanford.edu/pubs/dmcc-acl-2011.pdf)**
 
