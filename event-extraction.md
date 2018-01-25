@@ -85,7 +85,7 @@ description)
 
 **[LODE: Linking Open Descriptions of Events, 2009](https://cloudfront.escholarship.org/dist/prd/content/qt4pd6b5mh/qt4pd6b5mh.pdf)**
 
-**[Design and use of the Simple Event Model (SEM), 2009](http://semanticweb.cs.vu.nl/2009/11/sem/)**
+**[The Simple Event Model (SEM) Ontology, 2009](http://semanticweb.cs.vu.nl/2009/11/sem/)**
 
 
 
