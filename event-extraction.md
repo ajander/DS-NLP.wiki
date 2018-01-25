@@ -4,6 +4,8 @@
 
 This is the paper I'm presenting in Journal Club.
 
+Note: [Automatic Content Extraction (ACE) Program](https://www.ldc.upenn.edu/collaborations/past-projects/ace) has annotated event data that may be useful for training.
+
 **[REES: A Large-Scale Relation and Event Extraction System, 2000](https://www.aclweb.org/anthology/A/A00/A00-1011.pdf)**
 
 Step 1: Developed ontology of events across many domains - political, financial, etc.
