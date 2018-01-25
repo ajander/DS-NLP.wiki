@@ -61,6 +61,8 @@ Basically, their method is semantic role labeling followed by some filtering rul
 **[Semantics-based information extraction for detecting
 economic events, 2013](https://link.springer.com/content/pdf/10.1007%2Fs11042-012-1122-0.pdf)**
 
+**[Automated Detection of Financial Events in News Text, 2014](NLP/Automated Detection of Financial Events in News Text.pdf)**
+
 **[Comparable Study of Event Extraction in Newswire and Biomedical
 Domains, 2014](https://www.aclweb.org/anthology/C14-1214)**
 
