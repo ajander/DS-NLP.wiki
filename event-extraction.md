@@ -6,6 +6,10 @@ This is the paper I'm presenting in Journal Club.
 
 **[REES: A Large-Scale Relation and Event Extraction System, 2000](https://www.aclweb.org/anthology/A/A00/A00-1011.pdf)**
 
+**[The stages of event extraction, 2006](https://github.com/ajander/NLP/blob/master/The%20stages%20of%20event%20extraction.pdf)**
+
+**[Using Document Level Cross-Event Inference, 2010](https://github.com/ajander/NLP/blob/master/Using%20Document%20Level%20Cross-Event%20Inference.pdf)**
+
 **[DeRiVE 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
 
 This is a collection of papers about event extraction in relation to the semantic web.
@@ -58,6 +62,8 @@ Basically, their method is semantic role labeling followed by some filtering rul
 
 **[Event Extraction as Dependency Parsing, 2011](https://nlp.stanford.edu/pubs/dmcc-acl-2011.pdf)**
 
+**[Chinese News Event 5W1H Semantic Elements Extraction, 2012](https://github.com/ajander/NLP/blob/master/Chinese%20News%20Event%205W1H%20Semantic%20Elements%20Extraction.pdf)**
+
 **[Semantics-based information extraction for detecting
 economic events, 2013](https://link.springer.com/content/pdf/10.1007%2Fs11042-012-1122-0.pdf)**
 
@@ -72,6 +78,8 @@ An event usually consists of a trigger and an argument.
 description)
 
 **[Joint Event Extraction via Recurrent Neural Networks, 2016](https://cs.nyu.edu/~thien/pubs/jointEE.pdf)**
+
+**[Improving Event Extraction via Multimodal Integration, 2017](https://github.com/ajander/NLP/blob/master/Improving%20Event%20Extraction%20via%20Multimodal%20Integration.pdf)**
 
 ## Event Models
 
