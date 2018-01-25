@@ -10,7 +10,7 @@ This is the paper I'm presenting in Journal Club.
 
 **[Using Document Level Cross-Event Inference, 2010](https://github.com/ajander/NLP/blob/master/Using%20Document%20Level%20Cross-Event%20Inference.pdf)**
 
-**[DeRiVE 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
+**[DeRiVE, 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
 
 This is a collection of papers about event extraction in relation to the semantic web.
 
