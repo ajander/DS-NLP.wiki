@@ -4,6 +4,8 @@
 
 This is the paper I'm presenting in Journal Club.
 
+**[REES: A Large-Scale Relation and Event Extraction System, 2000](https://www.aclweb.org/anthology/A/A00/A00-1011.pdf)**
+
 **[DeRiVE 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
 
 This is a collection of papers about event extraction in relation to the semantic web.
@@ -54,13 +56,30 @@ Selecting event propositions: Decided a proposition could fit an event if it con
 
 Basically, their method is semantic role labeling followed by some filtering rules.
 
+**[Event Extraction as Dependency Parsing, 2011](https://nlp.stanford.edu/pubs/dmcc-acl-2011.pdf)**
+
+**[Semantics-based information extraction for detecting
+economic events, 2013](https://link.springer.com/content/pdf/10.1007%2Fs11042-012-1122-0.pdf)**
+
 **[Comparable Study of Event Extraction in Newswire and Biomedical
-Domains](https://www.aclweb.org/anthology/C14-1214)**
+Domains, 2014](https://www.aclweb.org/anthology/C14-1214)**
 
 An event usually consists of a trigger and an argument.
 * trigger - typically a verb or nominalized verb  that denotes the presence of the event
 * argument - usually entities (arguments are assigned semantic roles that characterise their contribution towards the event
 description)
 
-**[Event Extraction as Dependency Parsing, 2011](https://nlp.stanford.edu/pubs/dmcc-acl-2011.pdf)**
+**[Joint Event Extraction via Recurrent Neural Networks, 2016](https://cs.nyu.edu/~thien/pubs/jointEE.pdf)**
+
+## Event Models
+
+**[LODE: Linking Open Descriptions of Events, 2009](https://cloudfront.escholarship.org/dist/prd/content/qt4pd6b5mh/qt4pd6b5mh.pdf)**
+
+**[Design and use of the Simple Event Model (SEM), 2011](file:///home/adrienne/Downloads/190-248-1-SM.pdf)**
+
+
+
+
+
+
 
