@@ -25,6 +25,16 @@ Event tagger uses lexicon-driven, syntactically-based generic patterns. Example 
 ```
 Can add new events by changing the verb.
 
+Co-reference resolution resolves definite NPs of type org/person/loc and singular person pronouns (he/she) within 3 sentences. 
+
+Template generation is basically just a re-formatting of the output for practical purposes. Also merges events. (For example, a person can't die more than once.)
+
+Typical precision, recall, and F1 scores are around 70%. Some types of events have better scores than others.
+
+They mention a training set. I'm not sure what kind of training was done.
+
+A drawback is that it only handle verb-based events, not noun-based (such as "Bush's _meetings_ with anti-apartheid leaders"). Difficult because often these noun-based events refer to an event that was previously mentioned in verb-based form.
+
 
 **[The stages of event extraction, 2006](https://github.com/ajander/NLP/blob/master/The%20stages%20of%20event%20extraction.pdf)**
 
