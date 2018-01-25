@@ -95,6 +95,8 @@ Need to look at this more...
 
 **[Using Document Level Cross-Event Inference, 2010](https://github.com/ajander/NLP/blob/master/Using%20Document%20Level%20Cross-Event%20Inference.pdf)**
 
+There are easy-to-detect events that can be identified from local context (e.g., within sentence). Events that are harder to detect could be found by noting that certain types of events occur together with higher probability, so once you find the easy events, it can help you find the harder ones.
+
 **[DeRiVE, 2011](https://pdfs.semanticscholar.org/3dcd/fc3d743947d19c76145e12fb5197907e24b7.pdf#page=58)**
 
 This is a collection of papers about event extraction in relation to the semantic web.
@@ -146,6 +148,8 @@ Selecting event propositions: Decided a proposition could fit an event if it con
 Basically, their method is semantic role labeling followed by some filtering rules.
 
 **[Event Extraction as Dependency Parsing, 2011](https://nlp.stanford.edu/pubs/dmcc-acl-2011.pdf)**
+
+The issue addressed here is nested event structures.
 
 **[Chinese News Event 5W1H Semantic Elements Extraction, 2012](https://github.com/ajander/NLP/blob/master/Chinese%20News%20Event%205W1H%20Semantic%20Elements%20Extraction.pdf)**
 
