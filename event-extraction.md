@@ -35,8 +35,39 @@ They mention a training set. I'm not sure what kind of training was done.
 
 A drawback is that it only handle verb-based events, not noun-based (such as "Bush's _meetings_ with anti-apartheid leaders"). Difficult because often these noun-based events refer to an event that was previously mentioned in verb-based form.
 
-
 **[The stages of event extraction, 2006](https://github.com/ajander/NLP/blob/master/The%20stages%20of%20event%20extraction.pdf)**
+
+ACE model has 34 predefined categories of events. In the ACE model, detection of events involves:
+* detection of event anchors
+* assignment of an array of attributes
+* identification of arguments and assignment of roles
+* determination of event coreference
+
+Attributes are modality (asserted/other), polarity (pos/neg), genericity (specific/general), and tense (past/present/future/unspecified).
+
+Pipeline (each step is handled by a machine-learned classifier):
+* anchor identification - finding anchors and assigning them a type
+* argument identification - for each event mention
+* attribute assignment - for each event mention
+* event coreference - determining which event mentions refer to the same event
+
+They try 2 classifiers for the first three steps, [TiMBL](https://languagemachines.github.io/timbl/) and [MegaM](https://www.umiacs.umd.edu/~hal/megam/version0_3/), but only MegaM for event coreference. They trained and tested on an annotated ACE dataset used in MUC competitions. (539 training documents, 60 test documents)
+
+Preprocessing: Tokenize, split into sentences, dependency parsing (Charniak parser), convert parses to dependency relations.
+
+**Identifying event anchors**
+
+* A word classification task (most anchors are a single word)
+* Only look at certain parts of speech - nouns, verbs, adjectives, adverbs, pronouns, determiners, and prepositions. Each word with one of these tags is classified into one of the 34 event types (33 + None). 
+* The _vast_ majority are of None type, therefore classify in two stages: 1) binary classifier to identify as event anchor or not, and 2) multi-class classifier for those that are anchors to determine their type.
+
+Features used for anchor identification:
+* Lexical features: full word, lowercase word, lemmatized word, POS tag, depth of word in parse tree
+* WordNet features: ID of synset of first sense of the word, or of a WordNet entry that's morphologically related to the word (?)
+* Left context (3 words): lowercase, POS tag
+* Right context (3 words): lowercase, POS tag
+* Dependency features: if a dependent, then the label of the relation is used as well as the dependency head word, its POS tag, and its entity type
+* Related entity features: number of dependents of candidate word that are entities, labels of dependency relationss, etc...
 
 **[Using Document Level Cross-Event Inference, 2010](https://github.com/ajander/NLP/blob/master/Using%20Document%20Level%20Cross-Event%20Inference.pdf)**
 
