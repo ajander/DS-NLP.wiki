@@ -26,6 +26,11 @@ Two suggested methods:
 1. Apply Bonferroni correction
 2. Using experimental and holdout tests. Find rules from the experimental set, then 
 
+[Easily Add Significance Testing to your Market Basket Analysis in
+SAS® Enterprise Miner™, 2012](https://support.sas.com/resources/papers/proceedings12/204-2012.pdf)
+
+They use chi-squared.
+
 
 
 
