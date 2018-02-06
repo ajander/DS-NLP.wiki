@@ -18,7 +18,7 @@ Frequency-dependence is an alternative to the frequency-confidence framework. (D
 
 where gamma represents dependence. With this, significance increases when both frequency and dependence of the rule increase. They suggest a minimum thresholf of 2 for this function in order to find significant rules. They also give an equation for determining an appropriate minimum frequency threshold for the apriori algorithm, but it's more complex than what I want to use right now.
 
-Analyzing chi-squared as a measure of statistical significance for association rules: 
+Analyzing chi-squared as a measure of statistical significance for association rules: It is more difficult to apply as a threshold because it isn't monotonic. The order of rules according to their chi-squared value doesn't reflect their order in terms of significance.
 
 
 
