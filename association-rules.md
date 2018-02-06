@@ -20,6 +20,12 @@ where gamma represents dependence. With this, significance increases when both f
 
 Analyzing chi-squared as a measure of statistical significance for association rules: It is more difficult to apply as a threshold because it isn't monotonic. The order of rules according to their chi-squared value doesn't reflect their order in terms of significance.
 
+[Discovering Significant Patterns, 2007](https://link.springer.com/content/pdf/10.1007%2Fs10994-007-5006-x.pdf)
+
+Two suggested methods:
+1. Apply Bonferroni correction
+2. Using experimental and holdout tests. Find rules from the experimental set, then 
+
 
 
 
