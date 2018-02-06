@@ -24,7 +24,7 @@ Analyzing chi-squared as a measure of statistical significance for association r
 
 Two suggested methods:
 1. Apply Bonferroni correction
-2. Using experimental and holdout tests. Find rules from the experimental set, then 
+2. Using experimental and holdout tests. Find rules from the experimental set, then see if they pass statistical significance test (p-value with Bonferroni correction, or other test of your choice) on the holdout set.
 
 [Easily Add Significance Testing to your Market Basket Analysis in
 SAS® Enterprise Miner™, 2012](https://support.sas.com/resources/papers/proceedings12/204-2012.pdf)
