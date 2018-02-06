@@ -12,7 +12,10 @@ Using p-values to test significance: The null hypothesis is that P(X,Y) = P(X)P(
 
 Frequency-dependence is an alternative to the frequency-confidence framework. (Dependence = P(X,Y) / (P(X)P(Y)), aka lift) This paper suggests the following function of frequency and dependence as a measure of statistical significance:
 
-<img src="http://mathurl.com/y98933bc.png">
+<img align="center" src="http://mathurl.com/y98933bc.png">
+
+where gamma represents dependence.
+
 
 
 
