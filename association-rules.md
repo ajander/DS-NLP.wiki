@@ -16,7 +16,7 @@ Frequency-dependence is an alternative to the frequency-confidence framework. (D
 <img src="http://mathurl.com/y98933bc.png">
 </p>
 
-where gamma represents dependence. With this, significance increases when both frequency and dependence of the rule increase.
+where gamma represents dependence. With this, significance increases when both frequency and dependence of the rule increase. They suggest a minimum thresholf of 2 for this function in order to find significant rules. They also give an equation for determining an appropriate minimum frequency threshold for the apriori algorithm, but it's more complex than what I want to use right now.
 
 
 
