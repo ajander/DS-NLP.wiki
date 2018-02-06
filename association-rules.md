@@ -16,7 +16,7 @@ Frequency-dependence is an alternative to the frequency-confidence framework. (D
 <img src="http://mathurl.com/y98933bc.png">
 </p>
 
-where gamma represents dependence.
+where gamma represents dependence. With this, significance increases when both frequency and dependence of the rule increase.
 
 
 
