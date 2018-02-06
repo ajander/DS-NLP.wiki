@@ -6,5 +6,7 @@
 
 [Assessing the statistical significance of association rules, 2008](https://arxiv.org/pdf/1405.1360.pdf)
 
-* Frequency-confidence framework doesn't produce statistically significant rules. Results in both Type 1 and Type 2 errors.
+The frequency-confidence framework doesn't produce statistically significant rules. It results in both Type 1 and Type 2 errors.
+
+Using p-values to test significance: The null hypothesis is that P(X,Y) = P(X)P(Y). Typically, p < 0.05 is taken as significant. However, we test many rules and so we have a multiple testing problem - if you test 10,000 rules and use a p-value threshold of 0.05, you can expect to get 500 spurious rules. This can be handled with a Bonferroni correction, but it makes the threshold unnecessarily strict and therefore we lose some significant rules.
 
