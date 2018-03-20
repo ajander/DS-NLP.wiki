@@ -21,6 +21,6 @@ between two entities into one of the fixed relation types."
 * [A Survey of Deep Learning Methods for Relation Extraction](https://arxiv.org/pdf/1705.03645.pdf) - recent
 
 Subtasks of event extraction:
-* Named Entity Recognition
-* Relation Extraction (subj, pred, obj)
+* Named entity recognition
+* Relation extraction (subj, pred, obj)
 * Maybe text summarization? (then extract relation from summary - may be easier to identify an event through a summary than through individual sentences in a news article) - Can start by trying relation extraction on headlines
