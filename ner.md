@@ -1,4 +1,4 @@
-Training a model from scratch using spaCy 2.0
+## Training a model from scratch using spaCy 2.0
 
 Possible enhancements to implement, as described [here](https://github.com/explosion/spaCy/issues/1363)
 
