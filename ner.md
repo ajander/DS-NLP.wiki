@@ -20,6 +20,8 @@ For model accuracy, the quality of the labeled dataset is of primary importance.
 **Embed**
 
 Use embedding table to map sparse binary vectors to dense continuous vectors. Provides a representation of each individual token.
+* Features: norm, prefix, suffix, shape
+* Each feature is converted to a hash value
 
 **Encode**
 
