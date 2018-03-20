@@ -1,8 +1,8 @@
 ## Training a model from scratch using spaCy 2.0
 
-Possible enhancements to implement, as described [here](https://github.com/explosion/spaCy/issues/1363)
+Possible enhancements to implement
 
-To decrease training time:
+To decrease training time, as described [here](https://github.com/explosion/spaCy/issues/1363):
 * Use **spacy train** command from command line. This could be difficult in Windows.
 * Make documents (currently paragraphs) into shorter pieces of text, on the hypothesis that longer documents increase training time (anecdotal).
 * Check for thread contention. If this is the issue, explicitly set the number of threads to use.
