@@ -5,7 +5,7 @@ Procedure:
 * Train and evaluate spaCy ner model on labeled dataset
 * For new documents, the NER model should be able to find the entities. No regex or manual inspection.
 
-Note: How to test accuracy of model? Is evaluating against the labeled dataset sufficient, or do we need to have another person look at example and judge whether the model tags them correctly?
+Note: How to test accuracy of model? Is evaluating against the labeled dataset sufficient, or do we need to have another person look at examples and judge whether the model tags them correctly?
 
 Possible enhancements to implement
 
