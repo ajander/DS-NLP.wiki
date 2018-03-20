@@ -6,3 +6,4 @@ Information Extraction Links
 * [Latest OpenIE GitHub repo](https://github.com/dair-iitd/OpenIE-standalone)
 * [Paper with history of OpenIE](http://www.cse.iitd.ac.in/~mausam/papers/ijcai16a.pdf)
 * [Stanford OpenIE](https://nlp.stanford.edu/software/openie.shtml)
+* [MITIE GitHub repo](https://github.com/mit-nlp/MITIE)
