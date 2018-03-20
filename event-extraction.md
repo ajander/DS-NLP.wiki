@@ -7,3 +7,7 @@ Information Extraction Links
 * [Latest OpenIE GitHub repo](https://github.com/dair-iitd/OpenIE-standalone)
 * [Stanford OpenIE](https://nlp.stanford.edu/software/openie.shtml)
 * [MITIE GitHub repo](https://github.com/mit-nlp/MITIE)
+
+Subtasks of event extraction:
+* Named Entity Recognition
+* Relation Extraction (subj, pred, obj)
