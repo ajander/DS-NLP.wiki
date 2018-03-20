@@ -12,3 +12,5 @@ To decrease training time, as described [here](https://github.com/explosion/spaC
 The entities I'm most interested in are the rarest ones. I'm expecting (after training is finally done) that the model will perform worst on these entities. Some possible solutions:
 * Augment the training data by generating artificial documents that contain these entities. 
 * Use a rules-based approach for these particular entities, after labeling other more common entities with the ner model (therefore taking other entities out of the running and decreasing opportunities for the rules-based model to get confused). 
+
+For model accuracy, the quality of the labeled dataset is of primary importance. Take time to prepare accurately labeled training and evaluation sets.
