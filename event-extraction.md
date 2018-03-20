@@ -9,6 +9,12 @@ Information Extraction Links
 * [Stanford OpenIE](https://nlp.stanford.edu/software/openie.shtml)
 * [MITIE GitHub repo](https://github.com/mit-nlp/MITIE)
 
+Papers:
+* [A Brief Survey of Text Mining: Classification, Clustering and
+Extraction Techniques](https://arxiv.org/pdf/1707.02919.pdf)
+* [Cross-Sentence N-ary Relation Extraction with Graph LSTMs](https://arxiv.org/pdf/1708.03743.pdf) - recent
+* [A Survey of Deep Learning Methods for Relation Extraction](https://arxiv.org/pdf/1705.03645.pdf) - recent
+
 Subtasks of event extraction:
 * Named Entity Recognition
 * Relation Extraction (subj, pred, obj)
