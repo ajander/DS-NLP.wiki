@@ -35,3 +35,4 @@ Given a sentence matrix and a context vector, produce a single summary vector.
 **Predict**
 
 Structured prediction using a transition-based parser.
+* Multilayer perceptron?
