@@ -26,6 +26,7 @@ Use embedding table to map sparse binary vectors to dense continuous vectors. Pr
 **Encode**
 
 Use bidirectional RNN to map a sequence of word vectors to a sentence matrix. Provides a representation of tokens in context.
+* Uses trigram CNN?
 
 **Attend**
 
