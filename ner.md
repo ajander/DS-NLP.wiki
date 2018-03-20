@@ -1,5 +1,12 @@
 ## Training a model from scratch using spaCy 2.0
 
+Procedure:
+* Use regex and manual annotation to create a labeled dataset
+* Train and evaluate spaCy ner model on labeled dataset
+* For new documents, the NER model should be able to find the entities. No regex or manual inspection.
+
+Note: How to test accuracy of model? Is evaluating against the labeled dataset sufficient, or do we need to have another person look at example and judge whether the model tags them correctly?
+
 Possible enhancements to implement
 
 To decrease training time, as described [here](https://github.com/explosion/spaCy/issues/1363):
