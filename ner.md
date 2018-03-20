@@ -8,3 +8,7 @@ To decrease training time, as described [here](https://github.com/explosion/spaC
 * Check for thread contention. If this is the issue, explicitly set the number of threads to use.
 * Check whether dropout is being used. If not, add it. The version of spaCy I'm working with may not have the defaults set intelligently.
 * Alternatively, try training ner in spaCy 1.9, which apparently doesn't use deep learning.
+
+The entities I'm most interested in are the rarest ones. I'm expecting (after training is finally done) that the model will perform worst on these entities. Some possible solutions:
+* Augment the training data by generating artificial documents that contain these entities. 
+* Use a rules-based approach for these particular entities, after labeling other more common entities with the ner model (therefore taking other entities out of the running and decreasing opportunities for the rules-based model to get confused). 
