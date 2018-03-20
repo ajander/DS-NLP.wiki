@@ -12,6 +12,11 @@ Information Extraction Links
 Papers:
 * [A Brief Survey of Text Mining: Classification, Clustering and
 Extraction Techniques](https://arxiv.org/pdf/1707.02919.pdf)
+  * "There are many different techniques
+proposed for relation extraction. The most common method
+is consider the task as a classification problem: Given a couple of
+entities co-occurring in a sentence, how to categorize the relation
+between two entities into one of the fixed relation types."
 * [Cross-Sentence N-ary Relation Extraction with Graph LSTMs](https://arxiv.org/pdf/1708.03743.pdf) - recent
 * [A Survey of Deep Learning Methods for Relation Extraction](https://arxiv.org/pdf/1705.03645.pdf) - recent
 
