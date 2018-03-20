@@ -23,3 +23,4 @@ between two entities into one of the fixed relation types."
 Subtasks of event extraction:
 * Named Entity Recognition
 * Relation Extraction (subj, pred, obj)
+* Maybe text summarization? (then extract relation from summary - may be easier to identify an event through a summary than through individual sentences in a news article) - Can start by trying relation extraction on headlines
