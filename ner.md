@@ -14,3 +14,21 @@ The entities I'm most interested in are the rarest ones. I'm expecting (after tr
 * Use a rules-based approach for these particular entities, after labeling other more common entities with the ner model (therefore taking other entities out of the running and decreasing opportunities for the rules-based model to get confused). 
 
 For model accuracy, the quality of the labeled dataset is of primary importance. Take time to prepare accurately labeled training and evaluation sets.
+
+## spaCy's NER model: Embed, Encode, Attend, Predict
+
+**Embed**
+
+Use embedding table to map sparse binary vectors to dense continuous vectors. Provides a representation of each individual token.
+
+**Encode**
+
+Use bidirectional RNN to map a sequence of word vectors to a sentence matrix. Provides a representation of tokens in context.
+
+**Attend**
+
+Given a sentence matrix and a context vector, produce a single summary vector.
+
+**Predict**
+
+Structured prediction using a transition-based parser.
