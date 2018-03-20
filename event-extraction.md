@@ -24,3 +24,6 @@ Subtasks of event extraction:
 * Named entity recognition
 * Relation extraction (subj, pred, obj)
 * Maybe text summarization? (then extract relation from summary - may be easier to identify an event through a summary than through individual sentences in a news article) - Can start by trying relation extraction on headlines
+
+Possibly relevant to learn about:
+* [TextRank: Bringing Order into Texts](https://web.eecs.umich.edu/~mihalcea/papers/mihalcea.emnlp04.pdf) - Used for keyphrase extraction
