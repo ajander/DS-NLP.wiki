@@ -6,7 +6,7 @@ To decrease training time, as described [here](https://github.com/explosion/spaC
 * Use **spacy train** command from command line. This could be difficult in Windows.
 * Make documents (currently paragraphs) into shorter pieces of text, on the hypothesis that longer documents increase training time (anecdotal).
 * Check for thread contention. If this is the issue, explicitly set the number of threads to use.
-* Check whether dropout is being used. If not, add it. The version of spaCy I'm working with may not have the defaults set intelligently.
+* Check whether dropout is being used. If not, add it. The version of spaCy I'm working with may not have the defaults set intelligently. **Need to check the default settings, regardless of training speed.**
 * Alternatively, try training ner in spaCy 1.9, which apparently doesn't use deep learning.
 
 The entities I'm most interested in are the rarest ones. I'm expecting (after training is finally done) that the model will perform worst on these entities. Some possible solutions:
