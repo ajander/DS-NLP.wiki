@@ -4,8 +4,14 @@
   * The Unreasonable Effectiveness of Recurrent Neural Networks
 * [arg min blog](http://www.argmin.net/)
 * David Silver Reinforcement Learning lectures
+* Medium: [Towards Data Science](https://towardsdatascience.com/)
+  * [A non-NLP application of Word2Vec](https://towardsdatascience.com/a-non-nlp-application-of-word2vec-c637e35d3668)
 
 **Reading List**
+
+[Deep Knowledge Tracing](http://web.stanford.edu/~cpiech/bio/papers/deepKnowledgeTracing.pdf) 2015.  
+Chris Piech, Jonathan Bassen, Jonathan Huangz, Surya Ganguli, Mehran Sahami, Leonidas Guibas, Jascha Sohl-Dickstein. NIPS2015.  
+Embedding non-NLP sequential data
 
 [Fine-Grained Attention Mechanism for Neural Machine Translation](https://arxiv.org/pdf/1803.11407v2.pdf) 2018.  
 Heeyoul Choi, Kyunghyun Cho, Yoshua Bengio.
