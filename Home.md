@@ -1,10 +1,7 @@
 **Blogs**
-
-[colah's blog](http://colah.github.io/)
-
-[Andrej Karpathy blog](http://karpathy.github.io/) - Now on Medium instead, mostly.
-
-[arg min blog](http://www.argmin.net/)
+* [colah's blog](http://colah.github.io/)
+* [Andrej Karpathy blog](http://karpathy.github.io/) - Now on Medium instead, mostly.
+* [arg min blog](http://www.argmin.net/)
 
 **Reading List**
 
