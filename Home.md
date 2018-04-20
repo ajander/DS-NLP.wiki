@@ -1,3 +1,11 @@
+**Blogs**
+
+[colah's blog](http://colah.github.io/)
+
+[Andrej Karpathy blog](http://karpathy.github.io/) - Now on Medium instead, mostly.
+
+[arg min blog](http://www.argmin.net/)
+
 **Reading List**
 
 [Fine-Grained Attention Mechanism for Neural Machine Translation](https://arxiv.org/pdf/1803.11407v2.pdf) 2018.  
