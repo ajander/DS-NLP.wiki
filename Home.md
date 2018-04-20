@@ -1,5 +1,14 @@
 **Reading List**
 
+[A Framework for Benchmarking Entity-Annotation Systems](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40749.pdf) 2013.  
+Marco Cornolti, Paolo Ferragina, Massimiliano Ciaramita. 
+
+[Discrete Graph Hashing](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43145.pdf) 2014.  
+Wei Liu, Cun Mu, Sanjiv Kumar, Shih-Fu Chang. NIPS 2014.
+
+[Learning to Extract Local Events from the Web](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/43796.pdf) 2015.  
+John Foley, Michael Bendersky, Vanja Josifovski. SIGIR2015. 
+
 [A Study on Overfitting in Deep
 Reinforcement Learning](https://arxiv.org/pdf/1804.06893.pdf) 2018.   
 Chiyuan Zhang, Oriol Vinyals, Remi Munos, Samy Bengio (Google)
