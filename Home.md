@@ -6,6 +6,8 @@
 * David Silver Reinforcement Learning lectures
 * Medium: [Towards Data Science](https://towardsdatascience.com/)
   * [A non-NLP application of Word2Vec](https://towardsdatascience.com/a-non-nlp-application-of-word2vec-c637e35d3668)
+* [Unsupervised Pandas](https://unsupervisedpandas.com/) - on data engineering
+  * [Deploying Python Machine Learning Models to an API with Flask](https://unsupervisedpandas.com/python/deploying-machine-learning-models/)
 
 **Reading List**
 
