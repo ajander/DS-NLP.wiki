@@ -1,8 +1,9 @@
-**Blogs**
+**Blogs/Videos/Tutorials**
 * [colah's blog](http://colah.github.io/)
 * [Andrej Karpathy blog](http://karpathy.github.io/) - Now on Medium instead, mostly.
   * The Unreasonable Effectiveness of Recurrent Neural Networks
 * [arg min blog](http://www.argmin.net/)
+* David Silver Reinforcement Learning lectures
 
 **Reading List**
 
