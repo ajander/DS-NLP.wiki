@@ -1,5 +1,26 @@
 **Reading List**
 
+[Fine-Grained Attention Mechanism for Neural Machine Translation](https://arxiv.org/pdf/1803.11407v2.pdf) 2018.  
+Heeyoul Choi, Kyunghyun Cho, Yoshua Bengio.
+
+[Computer-Assisted Text Analysis for Social Science: Topic Models and Beyond](https://arxiv.org/pdf/1803.11045v2.pdf) 2018.  
+Ryan Wesslen.
+
+[LEARNING GENERAL PURPOSE DISTRIBUTED SENTENCE REPRESENTATIONS VIA LARGE SCALE MULTITASK LEARNING](https://arxiv.org/pdf/1804.00079v1.pdf) 2018.  
+Sandeep Subramanian, Adam Trischler, Yoshua Bengio, Christopher J. Pal. (Microsoft)
+
+[Universal Sentence Encoder](https://arxiv.org/pdf/1803.11175v1.pdf) 2018.  
+Daniel Cer, Yinfei Yang, Sheng-yi Kong, Nan Hua, Nicole Limtiaco, Rhomni St. John, Noah Constant, Mario Guajardo-Cespedes, Steve Yuan, Chris Tar, Yun-Hsuan Sng, Brian Strope, Ray Kurzweil.
+
+[The Case for Learned Index Structures](https://arxiv.org/pdf/1712.01208.pdf) 2017.  
+Tim Kraska, Alex Beutel, Ed H. Chi, Jeffrey Dean, Neoklis Polyzotis.
+
+[Natural Language Processing with Small Feed-Forward Networks](http://aclweb.org/anthology/D/D17/D17-1309.pdf) 2017.  
+Jan A. Botha, Emily Pitler, Ji Ma, Anton Bakalov, Alex Salcianu, David Weiss, Ryan MacDonald, Slav Petrov (Google). 2017 EMNLP.
+
+[Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf) 2017.  
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin. NIPS 2017.
+
 [A Framework for Benchmarking Entity-Annotation Systems](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40749.pdf) 2013.  
 Marco Cornolti, Paolo Ferragina, Massimiliano Ciaramita. 
 
