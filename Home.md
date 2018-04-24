@@ -11,6 +11,10 @@
 
 **Reading List**
 
+[Geing Deep Recommenders Fit: Bloom Embeddings for Sparse Binary Input/Output Networks](https://arxiv.org/pdf/1706.03993.pdf) 2017.  
+Joan Serr`a and Alexandros Karatzoglou.
+[github implementation and description](https://github.com/maciejkula/spotlight/tree/master/examples/bloom_embeddings)
+
 [Deep Knowledge Tracing](http://web.stanford.edu/~cpiech/bio/papers/deepKnowledgeTracing.pdf) 2015.  
 Chris Piech, Jonathan Bassen, Jonathan Huangz, Surya Ganguli, Mehran Sahami, Leonidas Guibas, Jascha Sohl-Dickstein. NIPS2015.  
 Embedding non-NLP sequential data
