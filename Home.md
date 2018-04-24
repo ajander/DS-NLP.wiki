@@ -11,6 +11,10 @@
 
 **Reading List**
 
+[Fast and Accurate Entity Recognition with Iterated Dilated Convolutions](http://www.aclweb.org/anthology/D17-1283) 2017.  
+Emma Strubell, Patrick Verga, David Belanger, Andrew McCallum.  
+Makes better use of GPU than does bidirectional LSTM.
+
 [Geing Deep Recommenders Fit: Bloom Embeddings for Sparse Binary Input/Output Networks](https://arxiv.org/pdf/1706.03993.pdf) 2017.  
 Joan Serr`a and Alexandros Karatzoglou.  
 [github implementation and description](https://github.com/maciejkula/spotlight/tree/master/examples/bloom_embeddings)
