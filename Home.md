@@ -11,6 +11,10 @@
 
 **Reading List**
 
+[Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030) 2016.  
+Guillaume Lample, Miguel Ballesteros, Sandeep Subramanian, Kazuya Kawakami, Chris Dyer.  
+spaCy NER model is based on their stack LSTM.
+
 [Fast and Accurate Entity Recognition with Iterated Dilated Convolutions](http://www.aclweb.org/anthology/D17-1283) 2017.  
 Emma Strubell, Patrick Verga, David Belanger, Andrew McCallum.  
 Makes better use of GPU than does bidirectional LSTM.
