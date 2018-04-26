@@ -15,7 +15,7 @@
 #### Evaluating Topic Model
 
 * Don't use perplexity
-* Use semantic coherence
+* Use semantic coherence (gensim has implementation)
 
 #### Visualizing Topic Model
 
