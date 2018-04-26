@@ -14,6 +14,9 @@
 
 #### Evaluating Topic Model
 
+* Don't use perplexity
+* Use semantic coherence
+
 #### Visualizing Topic Model
 
 pyLDAvis
