@@ -16,6 +16,7 @@
 
 * Don't use perplexity
 * Use semantic coherence (gensim has implementation)
+  * Need to use a held-out reference corpus
 
 #### Visualizing Topic Model
 
