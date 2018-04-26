@@ -9,6 +9,7 @@
 * [Unsupervised Pandas](https://unsupervisedpandas.com/) - on data engineering
   * [Deploying Python Machine Learning Models to an API with Flask](https://unsupervisedpandas.com/python/deploying-machine-learning-models/)
 * [Deep Spelling](https://machinelearnings.co/deep-spelling-9ffef96a24f6) - correct OCR mistakes in SentAnalysis project
+  * Try de-noising autoencoder for this
 
 **Reading List**
 
