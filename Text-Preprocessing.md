@@ -17,6 +17,7 @@
 * Don't use perplexity
 * Use semantic coherence (gensim has implementation)
   * Need to use a held-out reference corpus. For example, Wikipedia (if your own data should have topics similar to those you'd find on Wikipedia)
+* Can try word intrusion, but it relies on human assessment
 
 #### Visualizing Topic Model
 
