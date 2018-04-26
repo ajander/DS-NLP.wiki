@@ -11,7 +11,7 @@
 * [Deep Spelling](https://machinelearnings.co/deep-spelling-9ffef96a24f6) - correct OCR mistakes in SentAnalysis project
   * Try de-noising autoencoder for this
 
-**Reading List**
+**To Read**
 
 [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030) 2016.  
 Guillaume Lample, Miguel Ballesteros, Sandeep Subramanian, Kazuya Kawakami, Chris Dyer.  
@@ -77,5 +77,8 @@ Cheng Li, Michael Bendersky, Vijay Garg, Sujith Ravi (Google)
 
 [Improving semantic topic clustering for search queries with word co-occurrence and bigraph co-clustering](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45569.pdf) 2016.  
 Jing Kong, Alex Scott, Georg M. Goerg (Google)
+
+**Read**
+
 
 
