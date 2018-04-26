@@ -11,11 +11,12 @@
 * [Deep Spelling](https://machinelearnings.co/deep-spelling-9ffef96a24f6) - correct OCR mistakes in SentAnalysis project
   * Try de-noising autoencoder for this
 
-**To Read**
+**Reading List**
 
 [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030) 2016.  
 Guillaume Lample, Miguel Ballesteros, Sandeep Subramanian, Kazuya Kawakami, Chris Dyer.  
-spaCy NER model is based on their stack LSTM.
+* Two models: LSTM-CRF and Stack-LSTM
+* Inspiration for spaCy NER model.
 
 [Fast and Accurate Entity Recognition with Iterated Dilated Convolutions](http://www.aclweb.org/anthology/D17-1283) 2017.  
 Emma Strubell, Patrick Verga, David Belanger, Andrew McCallum.  
@@ -77,8 +78,5 @@ Cheng Li, Michael Bendersky, Vijay Garg, Sujith Ravi (Google)
 
 [Improving semantic topic clustering for search queries with word co-occurrence and bigraph co-clustering](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45569.pdf) 2016.  
 Jing Kong, Alex Scott, Georg M. Goerg (Google)
-
-**Read**
-
 
 
