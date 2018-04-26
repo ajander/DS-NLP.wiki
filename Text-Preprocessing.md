@@ -9,3 +9,12 @@
 4. Replace with stem (or lemma)
 5. Remove stopwords
 6. Filter tokens based on document frequency
+
+### Topic Modeling
+
+#### Evaluating Topic Model
+
+#### Visualizing Topic Model
+
+pyLDAvis
+
