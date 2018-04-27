@@ -18,6 +18,8 @@ Papers:
 
 ### Topic Modeling
 
+[Topic Modeling with topic coherence pipeline in gensim](https://markroxor.github.io/gensim/static/notebooks/topic_coherence_tutorial.html)
+
 #### Evaluating Topic Model
 
 * Don't use perplexity
