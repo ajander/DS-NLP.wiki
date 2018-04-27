@@ -20,6 +20,8 @@ Papers:
 
 [Topic Modeling with topic coherence pipeline in gensim](https://markroxor.github.io/gensim/static/notebooks/topic_coherence_tutorial.html)
 
+[A longer tutorial on LDA in gensim, end-to-end](https://www.machinelearningplus.com/nlp/topic-modeling-gensim-python/)
+
 #### Evaluating Topic Model
 
 * Don't use perplexity
