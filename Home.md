@@ -37,9 +37,6 @@ Embedding non-NLP sequential data
 [Fine-Grained Attention Mechanism for Neural Machine Translation](https://arxiv.org/pdf/1803.11407v2.pdf) 2018.  
 Heeyoul Choi, Kyunghyun Cho, Yoshua Bengio.
 
-[Computer-Assisted Text Analysis for Social Science: Topic Models and Beyond](https://arxiv.org/pdf/1803.11045v2.pdf) 2018.  
-Ryan Wesslen.
-
 [LEARNING GENERAL PURPOSE DISTRIBUTED SENTENCE REPRESENTATIONS VIA LARGE SCALE MULTITASK LEARNING](https://arxiv.org/pdf/1804.00079v1.pdf) 2018.  
 Sandeep Subramanian, Adam Trischler, Yoshua Bengio, Christopher J. Pal. (Microsoft)
 
