@@ -13,7 +13,7 @@
 
 **Reading List**
 
-[Context is Everything: Finding Meaning Statistically in Semantic Spaces](https://arxiv.org/pdf/1803.08493.pdf) 2018.
+[Context is Everything: Finding Meaning Statistically in Semantic Spaces](https://arxiv.org/pdf/1803.08493.pdf) 2018.  
 Eric Zelikman.  
 Vectorization that takes into account importance of word in context ("contextual saliency")
 
