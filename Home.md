@@ -13,6 +13,10 @@
 
 **Reading List**
 
+[Context is Everything: Finding Meaning Statistically in Semantic Spaces](https://arxiv.org/pdf/1803.08493.pdf) 2018.
+Eric Zelikman.  
+Vectorization that takes into account importance of word in context ("contextual saliency")
+
 [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030) 2016.  
 Guillaume Lample, Miguel Ballesteros, Sandeep Subramanian, Kazuya Kawakami, Chris Dyer.  
 * Two models: LSTM-CRF and Stack-LSTM
