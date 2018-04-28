@@ -10,6 +10,28 @@
 5. Remove stopwords
 6. Filter tokens based on document frequency
 
+Vectorization
+
+tf - term frequency
+* Just a count of each term in the vocabulary
+* Idea is that terms used more frequently are more important for understanding the content of the doc
+* Often just a binary 1/0 to indicate whether this word (in the vocabulary) was found in the doc
+
+tfidf - term frequency inverse document frequency
+* Count each term and then weight by the inverse document frequency - need equation
+* Idea is that terms used frequently in this doc but not frequently in the corpus overall are important for understanding the content of this doc
+
+In tf and tfidf:
+* Each word is represented by a one-hot vector, with a single non-zero element
+* Each doc is represented by a sparse vector
+* Distance between docs is determined by words they have in common, no semantics encoded
+
+word2vec / glove / skipthought
+* Each word is represented by a distributed vector (not a one-hot vector)
+* Word vectors come from neural network trained to a associate a word and its context
+* Can use vectors from pre-trained model (trained, e.g., on Wikipedia text to learn which words show up in which contexts) or can train your own - but requires a large corpus
+* Doc can be represented by the average of its word vectors, or by various other methods (either compositional or not)
+
 Papers:
 * Understanding Text Preprocessing for Latent Dirichlet Allocation
 * website: "Secret" Recipe for Topic Modeling Themes
