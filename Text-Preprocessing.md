@@ -32,6 +32,9 @@ word2vec / glove / skipthought
 * Can use vectors from pre-trained model (trained, e.g., on Wikipedia text to learn which words show up in which contexts) or can train your own - but requires a large corpus
 * Doc can be represented by the average of its word vectors, or by various other methods (either compositional or not)
 
+What does each vectorization technique do for you?
+* tf and tfidf
+
 Papers:
 * Understanding Text Preprocessing for Latent Dirichlet Allocation
 * website: "Secret" Recipe for Topic Modeling Themes
