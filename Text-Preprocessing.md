@@ -4,6 +4,10 @@
 
 Note: Need to collect any ngrams or phrases you might want to use BEFORE filtering out any tokens. But probably AFTER normalizing the tokens somewhat, because you probably want to filter the ngrams/phrases based on document frequency.
 
+If working with single-word tokens, probably do want to lemmatize and filter based on document frequency. Stopword list not that important.
+
+If working with multi-word ngrams, probably do not want to lemmatize (phrases won't make sense) and filtering based on document frequency won't get you very far because the more words in the ngram, the less probably it is just by nature. Doesn't tell you much about how important it is. Instead, use filtering rules on ngrams, probably involving a stopword list. 
+
 1. Tokenize
 2. Remove punctuation
 2. Remove digits
