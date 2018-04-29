@@ -13,6 +13,12 @@
 
 **Reading List**
 
+[MEMORY ARCHITECTURES IN RECURRENT NEURAL NETWORK LANGUAGE MODELS](https://pdfs.semanticscholar.org/2798/1998aaef92952eabef2c1490b926f9150c4f.pdf) 2018.  
+Dani Yogatama, Yishu Miao, Gabor Melis, Wang Ling, Adhiguna Kuncoro, Chris Dyer, Phil Blunsom. (Google DeepMind, University of Oxford)
+
+[ON THE STATE OF THE ART OF EVALUATION IN NEURAL LANGUAGE MODELS](https://arxiv.org/pdf/1707.05589.pdf) 2017.  
+G´abor Melis, Chris Dyer, Phil Blunsom. (Google DeepMind, University of Oxford)
+
 [Context is Everything: Finding Meaning Statistically in Semantic Spaces](https://arxiv.org/pdf/1803.08493.pdf) 2018.  
 Eric Zelikman.  
 Vectorization that takes into account importance of word in context ("contextual saliency")
