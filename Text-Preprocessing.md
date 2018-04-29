@@ -42,7 +42,7 @@ What does each vectorization technique do for you?
 * tf and tfidf
 
 Papers:
-* Understanding Text Preprocessing for Latent Dirichlet Allocation
+* [Understanding Text Preprocessing for Latent Dirichlet Allocation](http://www.cs.cornell.edu/~xanda/winlp2017.pdf) - Stopword removal not important for LDA results, just remove most frequent words. Stemming/lemmatization is harmful for LDA, it conflates words that should be separate.
 * website: "Secret" Recipe for Topic Modeling Themes
 * stack exchange, cross validated, latent dirichlet allocation and preprocessing
 * Text Preprocessing for Unsupervised Learning: Why It Matters, When It Misleads, etc.
