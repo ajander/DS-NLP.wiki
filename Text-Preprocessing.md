@@ -2,6 +2,8 @@
 
 ##### Typical Steps
 
+Note: Need to collect any ngrams or phrases you might want to use BEFORE filtering out any tokens. But probably AFTER normalizing the tokens somewhat, because you probably want to filter the ngrams/phrases based on document frequency.
+
 1. Tokenize
 2. Remove punctuation
 2. Remove digits
