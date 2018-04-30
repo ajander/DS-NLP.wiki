@@ -13,6 +13,9 @@
 
 **Reading List**
 
+[Evaluating Entity Linking with Wikipedia](https://ac.els-cdn.com/S0004370212000446/1-s2.0-S0004370212000446-main.pdf?_tid=aa90d293-8060-46c8-9888-63b5d7cc9a0d&acdnat=1525121523_abb73007ff2ff32f219dbe5e0f0491b5) 2013.  
+Ben Hachey, Will Radford, Joel Nothman, Matthew Honnibal, James R. Curran. 
+
 [MEMORY ARCHITECTURES IN RECURRENT NEURAL NETWORK LANGUAGE MODELS](https://pdfs.semanticscholar.org/2798/1998aaef92952eabef2c1490b926f9150c4f.pdf) 2018.  
 Dani Yogatama, Yishu Miao, Gabor Melis, Wang Ling, Adhiguna Kuncoro, Chris Dyer, Phil Blunsom. (Google DeepMind, University of Oxford)
 
