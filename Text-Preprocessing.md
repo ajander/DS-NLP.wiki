@@ -67,6 +67,26 @@ tokens = [t for t in tokens if t.is_alpha]
 
 #### 3. Possibly filter based on part-of-speech
 
+Tag each token by part-of-speech, then use the tags for filtering.
+
+spaCy's entire processing pipeline, including POS tagging, happens up-front in the ```doc = nlp(text)``` step. The POS tags are then available as an attribute of the token. spaCy uses [Universal POS Tags](http://universaldependencies.org/u/pos/all.html). 
+```
+valid_tags = {'ADJ', 'ADV', 'INTJ', 'NOUN', 'PROPN', 'VERB'}
+tokens = [t for t in tokens if t.pos_ in valid_tags]
+```
+
+By default, NLTK uses the [Penn Treebank POS Tags](https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html).
+```
+from nltk.tag import pos_tag
+# Keep adjectives, nouns, and verbs
+adj = {'JJ','JJR','JJS'}
+noun = {'NN','NNS','NNP','NNPS'}
+adverb = {'RB', 'RBR', 'RBS'}
+verb = {'VB','VBD','VBG','VBN','VBP','VBZ'}
+valid_tags = adj | noun | verb
+tokens = [t for t in tokens if pos_tag(t) in valid_tags]
+```
+
 #### 4. Possibly stem or lemmatize
 
 Stemming with NLTK:
