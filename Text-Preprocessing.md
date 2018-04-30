@@ -140,16 +140,27 @@ Each document is now represented as a list of (hopefully meaningful) tokens. To 
 * tfidf
 * word2vec
 
-#### tfidf Vectorization
+#### tfidf
 
 tfidf: term frequency-inverse document frequency
-* Count each term and then weight by the inverse document frequency - need equation
-* Idea is that terms used frequently in this doc but not frequently in the corpus overall are important for understanding the content of this doc
+* Count each term and then weight by inverse document frequency
+* The idea is that terms used frequently in this document but not frequently in the corpus overall are important for understanding the content of this document
+* sklearn has a [nice implementation](http://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html)
 
-In tfidf:
-* Each word is represented by a one-hot vector, with a single non-zero element
-* Each doc is represented by a sparse vector
-* Distance between docs is determined by words they have in common, no semantics encoded
+```
+from sklearn.feature_extraction.text import TfidfVectorizer
+corpus = [['the','sun','is','shining','today','it','is','a','great','day'],
+          ['today','is','my','birthday','going','to','the','circus'],
+          ['rain','again','today','is','the','sun','ever','coming','back'],
+          ['check','the','weather','rain','or','sun','today']]
+
+vectorizer = TfidfVectorizer()
+tfidf_matrix =  vectorizer.fit_transform([' '.join(doc) for doc in corpus])
+```
+
+Each entry in the tfidf matrix (also called a document-term matrix) is a tfidf score for a given word in a given document. Each row is a document in the corpus and each column is a word in the vocabulary. 
+
+#### word2vec
 
 word2vec / glove / skipthought
 * Each word is represented by a distributed vector (not a one-hot vector)
@@ -157,5 +168,9 @@ word2vec / glove / skipthought
 * Can use vectors from pre-trained model (trained, e.g., on Wikipedia text to learn which words show up in which contexts) or can train your own - but requires a large corpus
 * Doc can be represented by the average of its word vectors, or by various other methods (either compositional or not)
 
-What does each vectorization technique do for you?
-* tf and tfidf
+#### Comparison
+
+In tfidf:
+* Each word is represented by a one-hot vector, with a single non-zero element
+* Each doc is represented by a sparse vector
+* Distance between docs is determined by words they have in common, no semantics encoded
