@@ -3,8 +3,8 @@
 ### Outline
 
 * Background
-* Motivation
-* Typical preprocessing steps
+* Typical Preprocessing Steps
+* Sample Preprocessing Pipeline
 * Vectorization
 
 ### Background
@@ -14,11 +14,11 @@
 * Corpus: A collection of documents.
 * Vocabulary: The collection of tokens that appear in the corpus.
 
-### Typical Steps
+### Typical Preprocessing Steps
 
 * Exploration
   * View samples of text
-  * Look at document lengths, presence of special characters, ...
+  * Look at document lengths, presence of special characters, etc.
 * Segmentation
   * Tokenize
 * Normalization
@@ -136,9 +136,11 @@ tokens = [t for t in tokens if doc_freq[t] <= 0.5]
 
 ### Vectorization
 
-Each document is now represented as a list of (hopefully meaningful) tokens. To cluster or classify the documents, the list of tokens for each document needs to be converted to a vector. Two of the most common methods for doing this are:
-* tfidf
-* word2vec
+Each document is now represented as a list of (hopefully meaningful) tokens. To cluster or classify the documents, the list of tokens for each document needs to be converted to a vector. Ideally, vectors for words with similar meaning would be near each other in the vector space. 
+
+Most vectorization methods depend on the distributional hypothesis, which states that words that appear in the similar context have similar meanings. There are various ways of encoding this information into a vector. Two of the most common methods are:
+* tfidf (count-based)
+* neural word embeddings (prediction-based)
 
 #### tfidf
 
@@ -160,17 +162,14 @@ tfidf_matrix =  vectorizer.fit_transform([' '.join(doc) for doc in corpus])
 
 Each entry in the tfidf matrix (also called a document-term matrix) is a tfidf score for a given word in a given document. Each row is a document in the corpus and each column is a word in the vocabulary. 
 
-#### word2vec
+#### Neural word embeddings (e.g., word2vec, GloVe)
 
-word2vec / glove / skipthought
-* Each word is represented by a distributed vector (not a one-hot vector)
+Word embeddings
 * Word vectors come from neural network trained to a associate a word and its context
 * Can use vectors from pre-trained model (trained, e.g., on Wikipedia text to learn which words show up in which contexts) or can train your own - but requires a large corpus
-* Doc can be represented by the average of its word vectors, or by various other methods (either compositional or not)
+* A document can be represented by the average of its word vectors or by various other methods (either compositional or not)
 
-#### Comparison
-
-In tfidf:
-* Each word is represented by a one-hot vector, with a single non-zero element
-* Each doc is represented by a sparse vector
-* Distance between docs is determined by words they have in common, no semantics encoded
+In spaCy, the pre-trained word vector for a token is available as a token attribute, ```token.vector```.
+```
+word2vec_matrix = np.array([np.mean([nlp(t).vector for t in doc], axis=0) for doc in corpus])
+```
