@@ -65,7 +65,7 @@ Or use spaCy token method:
 tokens = [t for t in tokens if t.is_alpha]
 ```
 
-### 3. Lowercase, possibly stem or lemmatize
+#### 3. Lowercase, possibly stem or lemmatize
 
 Stemming with NLTK:
 ```
@@ -86,6 +86,9 @@ spaCy also has lemmatization:
 tokens = [t.lemma_ for t in tokens]
 ```
 
+#### 4. Filter based on document frequency
+
+Words that are very rare or very common across the corpus typically aren't very important to the meaning of a given document. 
 
 
 
