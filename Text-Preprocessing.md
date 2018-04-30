@@ -36,17 +36,31 @@ If working with single-word tokens, probably do want to lemmatize and filter bas
 
 If working with multi-word ngrams, probably do not want to lemmatize (phrases won't make sense) and filtering based on document frequency won't get you very far because the more words in the ngram, the less probably it is just by nature. Doesn't tell you much about how important it is. Instead, use filtering rules on ngrams, probably involving a stopword list. 
 
-##### Tokenization
+### Sample Preprocessing Pipeline
+
+#### Tokenize
 
 Simple version: Split on whitespace   
 ```
 tokens = text.split()
 ```
 
-More sophisticated: Use tokenization tool from a package such as spaCy or NLTK
+More sophisticated: Use tokenization tool from a package such as spaCy or NLTK  
 ```
 import nltk
 tokens = nltk.word_tokenize(text)
+```
+
+#### Remove tokens that have non-alphabetic characters (e.g., punctuation and digits)
+
+Can use regular expressions:
+```
+tokens = [t for t in tokens if not re.search(r'[^A-Za-z]', t)]
+```
+
+Or use spaCy token method:
+```
+tokens = [t for t in tokens if t.is_alpha]
 ```
 
 1. Tokenize
