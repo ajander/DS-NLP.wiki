@@ -1,3 +1,5 @@
+[Google's Wikilinks Corpus and how to use it](https://research.googleblog.com/2013/03/learning-from-big-data-40-million.html)
+
 Information Extraction Links
 
 * [Relation Extraction Slides Part 1 (Washington)](https://courses.cs.washington.edu/courses/cse517/13wi/slides/cse517wi13-RelationExtraction.pdf)
