@@ -2,6 +2,11 @@
 
 ##### Outline
 
+* Background
+* Motivation
+* Typical preprocessing steps
+* Vectorization
+
 ##### Background
 
 * Document: An individual sample of text. For example, a tweet, a news article, a consumer complaint.
