@@ -1,20 +1,20 @@
-### Text Preprocessing
+## Text Preprocessing
 
-##### Outline
+### Outline
 
 * Background
 * Motivation
 * Typical preprocessing steps
 * Vectorization
 
-##### Background
+### Background
 
 * Document: An individual sample of text. For example, a tweet, a news article, a consumer complaint.
 * Tokens: The units of which a document is composed. Usually token = word.
 * Corpus: A collection of documents.
 * Vocabulary: The collection of tokens that appear in the corpus.
 
-##### Typical Steps
+### Typical Steps
 
 * Exploration
   * View samples of text
@@ -38,7 +38,7 @@ If working with multi-word ngrams, probably do not want to lemmatize (phrases wo
 
 ### Sample Preprocessing Pipeline
 
-#### Tokenize
+#### 1. Tokenize
 
 Simple version: Split on whitespace   
 ```
@@ -51,7 +51,7 @@ import nltk
 tokens = nltk.word_tokenize(text)
 ```
 
-#### Remove tokens that have non-alphabetic characters (e.g., punctuation and digits)
+#### 2. Remove tokens that have non-alphabetic characters (e.g., punctuation and digits)
 
 Can use regular expressions:
 ```
@@ -62,6 +62,27 @@ Or use spaCy token method:
 ```
 tokens = [t for t in tokens if t.is_alpha]
 ```
+
+### 3. Lowercase, possibly stem or lemmatize
+
+Stemming with NLTK:
+```
+from nltk.stem import PorterStemmer
+stemmer = PorterStemmer()
+tokens = [stemmer.stem(t) for t in tokens]
+```
+
+Lemmatization with NLTK:
+```
+from nltk.stem import WordNetLemmatizer
+lemmatizer = WordNetLemmatizer()
+tokens = [lemmatizer.lemmatize(t) for t in tokens]
+```
+
+
+
+
+
 
 1. Tokenize
 2. Remove punctuation
