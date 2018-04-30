@@ -16,6 +16,9 @@
 
 ##### Typical Steps
 
+* Exploration
+  * View samples of text
+  * Look at document lengths, presence of special characters, ...
 * Segmentation
   * Tokenize
 * Normalization
