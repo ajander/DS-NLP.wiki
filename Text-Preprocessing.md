@@ -28,13 +28,7 @@
   * Remove punctuation and numerical tokens
   * Remove stopwords
   * Filter based on document frequency
-  * Filter based on other rules (word length, POS, ngram rules, ...)
-
-Note: Need to collect any ngrams or phrases you might want to use BEFORE filtering out any tokens. But probably AFTER normalizing the tokens somewhat, because you probably want to filter the ngrams/phrases based on document frequency.
-
-If working with single-word tokens, probably do want to lemmatize and filter based on document frequency. Stopword list not that important.
-
-If working with multi-word ngrams, probably do not want to lemmatize (phrases won't make sense) and filtering based on document frequency won't get you very far because the more words in the ngram, the less probably it is just by nature. Doesn't tell you much about how important it is. Instead, use filtering rules on ngrams, probably involving a stopword list. 
+  * Filter based on other rules (word length, POS, ngram rules, ...) 
 
 ### Sample Preprocessing Pipeline
 
@@ -69,7 +63,7 @@ tokens = [t for t in tokens if t.is_alpha]
 
 Tag each token by part-of-speech, then use the tags for filtering.
 
-spaCy's entire processing pipeline, including POS tagging, happens up-front in the ```doc = nlp(text)``` step. The POS tags are then available as an attribute of the token. spaCy uses [Universal POS Tags](http://universaldependencies.org/u/pos/all.html). 
+The POS tags of a spaCy token object are available as an attribute of the token. spaCy uses [Universal POS Tags](http://universaldependencies.org/u/pos/all.html). 
 ```
 valid_tags = {'ADJ', 'ADV', 'INTJ', 'NOUN', 'PROPN', 'VERB'}
 tokens = [t for t in tokens if t.pos_ in valid_tags]
@@ -140,21 +134,11 @@ tokens = [t for t in tokens if doc_count[t] >= 2]
 tokens = [t for t in tokens if doc_freq[t] <= 0.5]
 ```
 
- 
+### Vectorization
 
-
-
-
-
-1. Tokenize
-2. Remove punctuation
-2. Remove digits
-3. Lowercase
-4. Replace with stem (or lemma)
-5. Remove stopwords
-6. Filter tokens based on document frequency
-
-Vectorization
+Each document is now represented as a list of (hopefully meaningful) tokens. To cluster or classify the documents, the list of tokens for each document needs to be converted to a vector. Two of the most common methods for doing this are:
+* tfidf
+* word2vec
 
 tf - term frequency
 * Just a count of each term in the vocabulary
@@ -178,10 +162,3 @@ word2vec / glove / skipthought
 
 What does each vectorization technique do for you?
 * tf and tfidf
-
-Papers:
-* [Understanding Text Preprocessing for Latent Dirichlet Allocation](http://www.cs.cornell.edu/~xanda/winlp2017.pdf) - Stopword removal not important for LDA results, just remove most frequent words. Stemming/lemmatization is harmful for LDA, it conflates words that should be separate.
-* website: "Secret" Recipe for Topic Modeling Themes
-* stack exchange, cross validated, latent dirichlet allocation and preprocessing
-* Text Preprocessing for Unsupervised Learning: Why It Matters, When It Misleads, etc.
-
