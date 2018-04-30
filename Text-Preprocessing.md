@@ -38,6 +38,8 @@ If working with multi-word ngrams, probably do not want to lemmatize (phrases wo
 
 ### Sample Preprocessing Pipeline
 
+Note: In general, ```t``` in the following refers to a string token. However, in spaCy code examples I'm using ```t``` to refer to a spaCy token object (```t.text``` gives the string associated with the token).
+
 #### 1. Tokenize
 
 Simple version: Split on whitespace   
@@ -77,6 +79,11 @@ Lemmatization with NLTK:
 from nltk.stem import WordNetLemmatizer
 lemmatizer = WordNetLemmatizer()
 tokens = [lemmatizer.lemmatize(t) for t in tokens]
+```
+
+spaCy also has lemmatization:
+```
+tokens = [t.lemma_ for t in tokens]
 ```
 
 
