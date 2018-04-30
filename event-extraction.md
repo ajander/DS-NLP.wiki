@@ -1,4 +1,5 @@
-[Google's Wikilinks Corpus and how to use it](https://research.googleblog.com/2013/03/learning-from-big-data-40-million.html)
+[Google's Wikilinks Corpus and how to use it](https://research.googleblog.com/2013/03/learning-from-big-data-40-million.html)  
+[ReNoun: Fact Extraction for Nominal Attributes](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42849.pdf) - By Google Research. For facts that don't appear in verb form. 
 
 Information Extraction Links
 
