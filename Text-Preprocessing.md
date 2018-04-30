@@ -65,7 +65,9 @@ Or use spaCy token method:
 tokens = [t for t in tokens if t.is_alpha]
 ```
 
-#### 3. Lowercase, possibly stem or lemmatize
+#### 3. Possibly filter based on part-of-speech
+
+#### 4. Possibly stem or lemmatize
 
 Stemming with NLTK:
 ```
@@ -86,9 +88,39 @@ spaCy also has lemmatization:
 tokens = [t.lemma_ for t in tokens]
 ```
 
-#### 4. Filter based on document frequency
+#### 5. Filter stopwords
 
-Words that are very rare or very common across the corpus typically aren't very important to the meaning of a given document. 
+Words that are very common across the corpus typically aren't very important to the meaning of a given document. Stopword lists of the most common words in a given language are available in NLTK, sklearn, and spaCy, among others.
+
+Removing stopwords with NLTK:
+```
+from nltk.corpus import stopwords
+en_stopwords = stopwords.words('en')
+tokens = [t for t in tokens if t not in en_stopwords]
+```
+
+#### 6. Filter based on document frequency
+
+Some words may be common in your corpus even if they're not common in the language overall. For example, in an FRB corpus, the token 'bank' may be very common and not indicative of the content of an individual document. 
+
+On the other hand, tokens that are very rare in the corpus can indicate typos (such that the token only appears once with that particular spelling) or personal names. 
+
+Tokens can be filtered based on how many documents (or what percentage of the documents) they appear in. For example:
+```
+from collections import Counter
+doc_count = Counter()
+for token_list in df['Tokens']:
+    doc_count.update(set(token_list))
+    
+num_docs = len(df)
+doc_freq = {k: v/num_docs for (k,v) in doc_count.items()}
+
+# To filter the tokens in a given document:
+tokens = [t for t in tokens if doc_count[t] >= 2]
+tokens = [t for t in tokens if doc_freq[t] <= 0.5]
+```
+
+ 
 
 
 
