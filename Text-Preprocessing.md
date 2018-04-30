@@ -140,16 +140,13 @@ Each document is now represented as a list of (hopefully meaningful) tokens. To 
 * tfidf
 * word2vec
 
-tf - term frequency
-* Just a count of each term in the vocabulary
-* Idea is that terms used more frequently are more important for understanding the content of the doc
-* Often just a binary 1/0 to indicate whether this word (in the vocabulary) was found in the doc
+#### tfidf Vectorization
 
-tfidf - term frequency inverse document frequency
+tfidf: term frequency-inverse document frequency
 * Count each term and then weight by the inverse document frequency - need equation
 * Idea is that terms used frequently in this doc but not frequently in the corpus overall are important for understanding the content of this doc
 
-In tf and tfidf:
+In tfidf:
 * Each word is represented by a one-hot vector, with a single non-zero element
 * Each doc is represented by a sparse vector
 * Distance between docs is determined by words they have in common, no semantics encoded
