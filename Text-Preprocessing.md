@@ -38,7 +38,7 @@ If working with multi-word ngrams, probably do not want to lemmatize (phrases wo
 
 ### Sample Preprocessing Pipeline
 
-Note: In general, ```t``` in the following refers to a string token. However, in spaCy code examples I'm using ```t``` to refer to a spaCy token object (```t.text``` gives the token in string form).
+Note: In general, ```t``` in the following refers to a string token. However, in spaCy code examples I'm using ```t``` to refer to a spaCy token object. To get the string associated with a token ```t```, use ```t.text```.
 
 #### 1. Tokenize
 
