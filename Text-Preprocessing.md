@@ -1,6 +1,26 @@
 ### Text Preprocessing
 
+##### Outline
+
+##### Background
+
+* Document: An individual sample of text. For example, a tweet, a news article, a consumer complaint.
+* Tokens: The units of which a document is composed. Usually token = word.
+* Corpus: A collection of documents.
+* Vocabulary: The collection of tokens that appear in the corpus.
+
 ##### Typical Steps
+
+* Segmentation
+  * Tokenize
+* Normalization
+  * Lowercase
+  * Stem or lemmatize
+* Filtering
+  * Remove punctuation and numerical tokens
+  * Remove stopwords
+  * Filter based on document frequency
+  * Filter based on other rules (word length, POS, ngram rules, ...)
 
 Note: Need to collect any ngrams or phrases you might want to use BEFORE filtering out any tokens. But probably AFTER normalizing the tokens somewhat, because you probably want to filter the ngrams/phrases based on document frequency.
 
