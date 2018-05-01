@@ -8,3 +8,9 @@
 * [Building Autoencoders in Keras](https://blog.keras.io/building-autoencoders-in-keras.html) - Good guide to Keras coding style. From the Keras blog, written by one of the authors of Keras.
 * [DeepSpell code on GitHub](https://github.com/MajorTal/DeepSpell) - Good details in here and in the linked blog post.
 * [Deconvolutional Paragraph Representation Learning](https://arxiv.org/pdf/1708.04729.pdf) - Not about correcting text, but has some info on character-level distance metrics and process for randomly introducing errors to create training set.
+
+#### To Do
+
+* Code a sequence-to-sequence autoencoder (possibly with numerical input first, eventually with character input). Randomly replace characters and see how well it can reconstruct original input.
+* Need to define an appropriate loss function, such as edit distance.
+* Look for ways to improve model performance. 
