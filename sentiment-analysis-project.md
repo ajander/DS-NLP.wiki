@@ -13,6 +13,6 @@
 
 * Code a sequence-to-sequence autoencoder. Randomly replace characters and see how well it can reconstruct original input.
 * Figure out how to vectorize character-level data for input to LSTM.
-  * In [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/), 
+  * In [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/), Karpathy uses one-hot encoding to vectorize character-level input.
 * Need to define an appropriate loss function, such as edit distance.
 * Look for ways to improve model performance. 
