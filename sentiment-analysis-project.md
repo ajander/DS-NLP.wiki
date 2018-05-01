@@ -11,6 +11,7 @@
 
 #### To Do
 
-* Code a sequence-to-sequence autoencoder (possibly with numerical input first, eventually with character input). Randomly replace characters and see how well it can reconstruct original input.
+* Code a sequence-to-sequence autoencoder. Randomly replace characters and see how well it can reconstruct original input.
+* Figure out how to vectorize character-level data for input to LSTM.
 * Need to define an appropriate loss function, such as edit distance.
 * Look for ways to improve model performance. 
