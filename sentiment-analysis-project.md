@@ -14,6 +14,8 @@
 * Code a sequence-to-sequence autoencoder. Randomly replace characters and see how well it can reconstruct original input.
 * Figure out how to vectorize character-level data for input to LSTM.
   * In [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/), Karpathy uses one-hot encoding to vectorize character-level input.
+  * The Keras team [recommends](https://github.com/keras-team/keras/issues/40) padding with zeros to get sequences all of the same length. 
+  * [Other sources](https://stackoverflow.com/questions/38189070/how-do-i-create-a-variable-length-input-lstm-in-keras) suggest masking. 
 * Need to define an appropriate loss function, such as edit distance.
 * Look for ways to improve model performance. 
 * Get Keras with TensorFlow backend installed on home laptop.
