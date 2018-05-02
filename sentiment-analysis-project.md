@@ -16,3 +16,4 @@
   * In [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/), Karpathy uses one-hot encoding to vectorize character-level input.
 * Need to define an appropriate loss function, such as edit distance.
 * Look for ways to improve model performance. 
+* Get Keras with TensorFlow backend installed on home laptop.
