@@ -22,6 +22,7 @@ entities co-occurring in a sentence, how to categorize the relation
 between two entities into one of the fixed relation types."
 * [Cross-Sentence N-ary Relation Extraction with Graph LSTMs](https://arxiv.org/pdf/1708.03743.pdf) - recent
 * [A Survey of Deep Learning Methods for Relation Extraction](https://arxiv.org/pdf/1705.03645.pdf) - recent
+* [Identifying Relations for Open Information Extraction](https://aclanthology.info/pdf/D/D11/D11-1142.pdf) - ReVerb. [Code on GitHub](https://github.com/knowitall/reverb): CLI.
 
 Subtasks of event extraction:
 * Named entity recognition
