@@ -8,7 +8,6 @@ Information Extraction Links
 * [Information Extraction Slides (Stanford)](https://web.stanford.edu/class/cs124/lec/Information_Extraction_and_Named_Entity_Recognition.pdf)
 * [Relation Extraction Slides (Carnegie Mellon)](http://www.cs.cmu.edu/~nbach/papers/A-survey-on-Relation-Extraction-Slides.pdf)
 * [Stack Overflow suggestions for relation extractor](https://stackoverflow.com/questions/27588702/need-a-good-relation-extractor)
-* [Latest OpenIE GitHub repo](https://github.com/dair-iitd/OpenIE-standalone)
 * [Stanford OpenIE](https://nlp.stanford.edu/software/openie.shtml)
 * [MITIE GitHub repo](https://github.com/mit-nlp/MITIE)
 * [OpenIE 5.0 on GitHub](https://github.com/dair-iitd/OpenIE-standalone) - U of Washington successor to ReVerb and Ollie.
