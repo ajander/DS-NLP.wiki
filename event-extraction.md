@@ -11,6 +11,7 @@ Information Extraction Links
 * [Latest OpenIE GitHub repo](https://github.com/dair-iitd/OpenIE-standalone)
 * [Stanford OpenIE](https://nlp.stanford.edu/software/openie.shtml)
 * [MITIE GitHub repo](https://github.com/mit-nlp/MITIE)
+* [OpenIE 5.0 on GitHub](https://github.com/dair-iitd/OpenIE-standalone) - U of Washington successor to ReVerb and Ollie.
 
 Papers:
 * [A Brief Survey of Text Mining: Classification, Clustering and
