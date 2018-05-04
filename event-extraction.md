@@ -28,6 +28,7 @@ between two entities into one of the fixed relation types."
 Subtasks of event extraction:
 * Named entity recognition
 * Coreference resolution: finding all expressions (including pronouns) that refer to the same entity in a text
+  * [Python library for coreference resolution](https://github.com/huggingface/neuralcoref) - Uses spaCy. Based on this paper: [Deep Reinforcement Learning for Mention-Ranking Coreference Models](https://cs.stanford.edu/people/kevclark/resources/clark-manning-emnlp2016-deep.pdf)
 * Entity linking: aligning a textual mention of a named entity to an appropriate entry in a knowledge base
 * Relation extraction (subj, pred, obj)
 * Maybe text summarization? (then extract relation from summary - may be easier to identify an event through a summary than through individual sentences in a news article) - Can start by trying relation extraction on headlines
