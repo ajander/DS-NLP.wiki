@@ -25,7 +25,7 @@ between two entities into one of the fixed relation types."
 * [A Survey of Deep Learning Methods for Relation Extraction](https://arxiv.org/pdf/1705.03645.pdf) - recent
 * [Identifying Relations for Open Information Extraction](https://aclanthology.info/pdf/D/D11/D11-1142.pdf) - ReVerb. [Code on GitHub](https://github.com/knowitall/reverb): CLI.
 * [Simple Coreference Resolution with Rich Syntactic and Semantic Features](https://aclanthology.info/pdf/D/D09/D09-1120.pdf) - ReNoun uses this technique for coreference resolution.
-* [Open Language Learning for Information Extraction](https://aclanthology.info/pdf/D/D12/D12-1048.pdf) - OLLIE, builds on ReVerb using distant supervision (?).
+* [Open Language Learning for Information Extraction](https://aclanthology.info/pdf/D/D12/D12-1048.pdf) - OLLIE, builds on ReVerb using distant supervision.
 
 Subtasks of event extraction:
 * Named entity recognition
