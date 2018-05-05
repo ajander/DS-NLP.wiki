@@ -37,6 +37,7 @@ Possible stopping criteria:
 * Fixed number of iterations
 * No change in cluster centers from one iteration to the next
 * RSS (residual sum of squares) falls below a threshold
+* Decrease in RSS falls below a threshold (RSS begins to decrease more slowly, approaching convergence)
 
 ### Evaluating Clusters
 
