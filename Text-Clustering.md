@@ -16,3 +16,4 @@ Two best-known clustering algorithms:
 Considerations:
 * Assign each document to a cluster, or let some remain unassigned?
 * How to measure goodness of clusters?
+* How to label clusters? (e.g., how to find the topic of each cluster)
