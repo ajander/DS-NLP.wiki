@@ -26,3 +26,12 @@ Two best-known clustering algorithms:
 ### K-Means Clustering
 
 Need to decide apriori how many clusters you want.
+
+### Evaluating Clusters
+
+* Internal criteria
+  * High intra-cluster similarity and low inter-cluster similarity
+* External criteria
+  * Purity
+  * Normalized mutual information
+  * 
