@@ -16,6 +16,7 @@ Considerations:
 * What distance measure to use?
 * Assign each document to a cluster, or let some remain unassigned?
 * Hard vs. soft clustering - hard = each document belongs to one cluster, soft = each document represented by a distribution over clusters
+* Stopping criterion - Clustering is iterative, how to decide when to stop iterations?
 * How to measure goodness of clusters?
 * How to label clusters? (e.g., how to find the topic of each cluster)
 
@@ -31,6 +32,11 @@ Two best-known clustering algorithms:
 Need to decide apriori how many clusters you want.
 
 Objective: Minimize average squared distance between points and cluster centers (centroids). Assumes input vectors are length-normalized.
+
+Possible stopping criteria:
+* Fixed number of iterations
+* No change in cluster centers from one iteration to the next
+* RSS (residual sum of squares) falls below a threshold
 
 ### Evaluating Clusters
 
