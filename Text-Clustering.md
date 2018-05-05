@@ -26,6 +26,7 @@ Two best-known clustering algorithms:
 ### K-Means Clustering
 
 [YouTube animation of k-means clustering](https://youtu.be/5I3Ei69I40s)
+[Visualizing k-means clustering](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html) - Importance of choosing number of clusters, impact of random initializations of cluster centers
 
 Need to decide apriori how many clusters you want.
 
