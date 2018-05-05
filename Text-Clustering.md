@@ -15,5 +15,6 @@ Two best-known clustering algorithms:
 
 Considerations:
 * Assign each document to a cluster, or let some remain unassigned?
+* Hard vs. soft clustering - hard = each document belongs to one cluster, soft = each document represented by a distribution over clusters
 * How to measure goodness of clusters?
 * How to label clusters? (e.g., how to find the topic of each cluster)
