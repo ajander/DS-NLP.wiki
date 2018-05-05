@@ -4,14 +4,13 @@
 
 Unsupervised. Trying to discover structure in the dataset, vs. predicting a right/wrong answer.
 
+### Applications of Text Clustering
+
+* If one document in a cluster is relevant to your search, we assume the others are, too
+
 ### Resources
 
 * [Introduction to Statistical Learning, Chapter 10 Unsupervised Learning](http://www-bcf.usc.edu/~gareth/ISL/ISLR%20Seventh%20Printing.pdf)
-
-
-Two best-known clustering algorithms:
-* K-Means 
-* Hierarchical 
 
 Considerations:
 * What distance measure to use?
@@ -19,3 +18,11 @@ Considerations:
 * Hard vs. soft clustering - hard = each document belongs to one cluster, soft = each document represented by a distribution over clusters
 * How to measure goodness of clusters?
 * How to label clusters? (e.g., how to find the topic of each cluster)
+
+Two best-known clustering algorithms:
+* K-Means 
+* Hierarchical 
+
+### K-Means Clustering
+
+Need to decide apriori how many clusters you want.
