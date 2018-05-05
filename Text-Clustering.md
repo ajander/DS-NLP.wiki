@@ -30,6 +30,7 @@ Two best-known clustering algorithms:
 [Visualizing k-means clustering](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html) - Importance of choosing number of clusters, impact of random initializations of cluster centers
 
 Need to decide apriori how many clusters you want.
+* One way to do this is do fixed number of iterations for various choices of k. Look at RSSmin for each k and find "knee".
 
 Objective: Minimize average squared distance between points and cluster centers (centroids). Assumes input vectors are length-normalized.
 
