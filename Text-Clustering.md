@@ -52,6 +52,8 @@ Procedure:
 * Merge the two "closest" clusters
 * Repeat
 
+This results in a [dendrogram](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXJ3194AmH40%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXJ3194AmH40&docid=q3XGWbJ4avq0rM&tbnid=oSx9yxnx5DUgIM%3A&vet=1&w=1280&h=720&bih=934&biw=1920&ved=0ahUKEwiJxsyUs-_aAhUIVN8KHd9jBXMQMwhfKBgwGA&iact=c&ictx=1). Later, decide where to cut the dendrogram.
+
 How to define distance between clusters: Linkage
 * Single, complete, average, ...
 
