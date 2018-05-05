@@ -10,7 +10,8 @@ Unsupervised. Trying to discover structure in the dataset, vs. predicting a righ
 
 ### Resources
 
-* [Introduction to Statistical Learning, Chapter 10 Unsupervised Learning](http://www-bcf.usc.edu/~gareth/ISL/ISLR%20Seventh%20Printing.pdf)
+* [Introduction to Statistical Learning, Chapter 10: Unsupervised Learning](http://www-bcf.usc.edu/~gareth/ISL/ISLR%20Seventh%20Printing.pdf)
+* [sklearn User Guide, Section 2.3: Clustering](http://scikit-learn.org/stable/modules/clustering.html)
 
 Considerations:
 * What distance measure to use?
