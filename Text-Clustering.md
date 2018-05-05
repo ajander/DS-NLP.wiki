@@ -45,6 +45,16 @@ Possible stopping criteria:
 * RSS (residual sum of squares) falls below a threshold
 * Decrease in RSS falls below a threshold (RSS begins to decrease more slowly, approaching convergence)
 
+### Hierarchical Agglomerative Clustering
+
+Procedure:
+* Start with each point in its own cluster
+* Merge the two "closest" clusters
+* Repeat
+
+How to define distance between clusters: Linkage
+* Single, complete, average, ...
+
 ### Evaluating Clusters
 
 * Internal criteria
