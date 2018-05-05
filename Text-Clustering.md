@@ -25,6 +25,8 @@ Two best-known clustering algorithms:
 
 ### K-Means Clustering
 
+[YouTube animation of k-means clustering](https://youtu.be/5I3Ei69I40s)
+
 Need to decide apriori how many clusters you want.
 
 Objective: Minimize average squared distance between points and cluster centers (centroids). Assumes input vectors are length-normalized.
