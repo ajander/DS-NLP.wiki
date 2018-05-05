@@ -14,6 +14,9 @@ Unsupervised. Trying to discover structure in the dataset, vs. predicting a righ
 
 Considerations:
 * What distance measure to use?
+  * Euclidean distance
+  * Cosine distance
+  * Kullback-Leibler divergence
 * Assign each document to a cluster, or let some remain unassigned?
 * Hard vs. soft clustering - hard = each document belongs to one cluster, soft = each document represented by a distribution over clusters
 * Stopping criterion - Clustering is iterative, how to decide when to stop iterations?
