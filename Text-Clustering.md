@@ -27,6 +27,8 @@ Two best-known clustering algorithms:
 
 Need to decide apriori how many clusters you want.
 
+Objective: Minimize average squared distance between points and cluster centers (centroids). Assumes input vectors are length-normalized.
+
 ### Evaluating Clusters
 
 * Internal criteria
