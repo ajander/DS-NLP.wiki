@@ -24,6 +24,7 @@ Considerations:
 * Stopping criterion - Clustering is iterative, how to decide when to stop iterations?
 * How to measure goodness of clusters?
 * How to label clusters? (e.g., how to find the topic of each cluster)
+* Connectivity, density-based, ...
 
 Two best-known clustering algorithms:
 * K-Means 
