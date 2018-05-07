@@ -12,7 +12,7 @@
 
 Clustering is an application of unsupervised learning. The goal is to discover structure in the dataset, rather than to  predict an answer or outcome. Success = the user finds the clusters to be meaningful and useful.
 
-**Terminology**
+Terminology:
 
 * Document: An individual sample of text. For example, a tweet, a news article, a consumer complaint.
 * Tokens: The units of which a document is composed. Usually token = word.
