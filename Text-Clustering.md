@@ -25,13 +25,11 @@ In text clustering, we try to group similar documents into clusters. Some possib
 * Finding themes in consumer complaint descriptions
 * Customer segmentation for marketing
 
-### Applications of Text Clustering
-
-* If one document in a cluster is relevant to your search, we assume the others are, too
-
 ### Considerations
-* Choosing number of clusters, for algorithms that require it as a parameter
-  * [The problem with the "knee" method](https://www.google.com/search?rls=com.microsoft%3Aen-US%3AIE-Address&biw=1920&bih=934&tbm=isch&sa=1&ei=8HjvWtjzHIKyggfmtpvoBw&q=choosing+k+for+clustering&oq=choosing+k+for+clustering&gs_l=img.3...84783.87678.0.87785.25.13.0.0.0.0.433.1785.0j5j1j1j1.8.0....0...1c.1.64.img..17.5.1328...0j0i67k1j0i30k1j0i8i30k1j0i24k1.0.WONbVR5PDPg#imgrc=St7axwm28C9ogM:&spf=1525643646210)
+
+* Choosing the number of clusters, for algorithms that require it as a parameter
+  * A "knee" method is often suggested but can be [problematic to implement](https://www.google.com/search?rls=com.microsoft%3Aen-US%3AIE-Address&biw=1920&bih=934&tbm=isch&sa=1&ei=8HjvWtjzHIKyggfmtpvoBw&q=choosing+k+for+clustering&oq=choosing+k+for+clustering&gs_l=img.3...84783.87678.0.87785.25.13.0.0.0.0.433.1785.0j5j1j1j1.8.0....0...1c.1.64.img..17.5.1328...0j0i67k1j0i30k1j0i8i30k1j0i24k1.0.WONbVR5PDPg#imgrc=St7axwm28C9ogM:&spf=1525643646210).
+  * Often, the choice is based on subjective evaluation of results for different choices of cluster number.
 * What distance measure to use?
   * Euclidean distance
   * Cosine distance
