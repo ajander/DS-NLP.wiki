@@ -31,7 +31,7 @@ In text clustering, we try to group similar documents into clusters. Some possib
 In choosing an algorithm:
 * What is the expected structure of the data?
   * Flat vs. hierarchical
-  * Clusters defined by shape/size, density, connectivity, ...
+  * Clusters defined by shape/size, density, connectivity
   * [Different algorithms work better for different cluster types](http://scikit-learn.org/stable/modules/clustering.html#overview-of-clustering-methods)
 * Complete or partial clustering
   * Should all documents be assigned to a cluster, or might there be outliers that should be left unassigned?
@@ -56,7 +56,7 @@ Once an algorithm has been selected:
 ### K-Means Clustering
 
 Algorithm:
-1. Randomly select __k__ points as initial cluster centroids
+1. Randomly select k points as initial cluster centroids
 2. Form clusters by assigning each data point to the closest cluster center
 3. Recompute the cluster centroids based on the points in the cluster
 4. Repeat steps 2 and 3 until the centroids no longer change
@@ -91,21 +91,21 @@ Advantages and disadvantages: ...
 ### DBSCAN
 
 Algorithm:
-1. Label all points as core, border, or noise points based on __eps__ and __min_samples__ parameters
+1. Label all points as core, border, or noise points based on _eps_ and _min_samples_ parameters
 2. Eliminate noise points
-3. Connect any core points that are within __eps__ of each other
+3. Connect any core points that are within _eps_ of each other
 4. Make each group of connected core points into a cluster
 5. Assign border points to the cluster of their associated core point
 
 ![Core, border, and noise points](https://i.imgur.com/phko0ix.png)
 
-Methods for choosing __eps__ and __min_samples__:
+Methods for choosing _eps_ and _min_samples_:
 * k-dist:
   * Compute k<sup>th</sup> nearest neighbor distance (k-dist) for all data points for some value of k
   * Plot them in increasing k-dist order
-  * Find the k-dist at which a sharp change occurs. Use this for __eps__ and use k for __min_samples__
+  * Find the k-dist at which a sharp change occurs. Use this for _eps_ and use k for _min_samples_
 * Grid search:
-  * Repeat DBSCAN clustering with different choices of __eps__ and __min_samples__
+  * Repeat DBSCAN clustering with different choices of _eps_ and _min_samples_
   * Select the values that result in a suitable number and size of clusters
 
 ### Visualizing and Evaluating Clusters
