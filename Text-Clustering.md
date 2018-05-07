@@ -53,7 +53,7 @@ Once an algorithm has been selected:
 
 ### K-Means Clustering
 
-K-Means Algorithm:
+Algorithm:
 1. Randomly select __k__ points as initial cluster centroids
 2. Form clusters by assigning each data point to the closest cluster center
 3. Recompute the cluster centroids based on the points in the cluster
@@ -69,7 +69,7 @@ Disadvantages: Has trouble with non-spherical clusters or clusters with very dif
 
 ### Hierarchical Agglomerative Clustering
 
-Procedure:
+Algorithm:
 1. Initially, define each point as a cluster
 2. Compute the proximity between clusters
 3. Merge the two closest clusters
@@ -85,6 +85,13 @@ Code implementation of agglomerative clustering on documents preprocessed into t
 Advantages and disadvantages: ...
 
 ### DBSCAN
+
+Algorithm:
+1. Label all points as core, border, or noise points based on __eps__ and __min_samples__ parameters
+2. Eliminate noise points
+3. Connect any core points that are within __eps__ of each other
+4. Make each group of connected core points into a cluster
+5. Assign border points to the cluster of their associated core point
 
 ![Core, border, and noise points](https://i.imgur.com/phko0ix.png)
 
