@@ -86,7 +86,7 @@ Advantages and disadvantages: ...
 
 ### DBSCAN
 
-
+![Core, border, and noise points](https://i.imgur.com/phko0ix.png)
 
 ### Visualizing and Evaluating Clusters
 
