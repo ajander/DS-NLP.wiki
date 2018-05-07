@@ -34,16 +34,14 @@ In text clustering, we try to group similar documents into clusters. Some possib
 * Choosing a distance measure
   * Euclidean: L<sub>1</sub> norm, L<sub>2</sub> norm
   * Non-Euclidean: Jaccard distance, cosine distance, edit distance
-* Assign each document to a cluster, or let some remain unassigned?
-* Hard vs. soft clustering - hard = each document belongs to one cluster, soft = each document represented by a distribution over clusters
-* Stopping criterion - Clustering is iterative, how to decide when to stop iterations?
-* How to measure goodness of clusters?
-* How to label clusters? (e.g., how to find the topic of each cluster)
+* Complete or incomplete clustering
+  * Should all documents be assigned to a cluster, or might there be outliers that should be left unassigned?
+* Hard or soft clustering
+  * Hard clustering: Each document belongs to only one cluster
+  * Soft clustering: Each document is represented by a distribution over clusters
+* How to extract topics from each cluster
+  * 
 * Connectivity, density-based, ...
-
-Two best-known clustering algorithms:
-* K-Means 
-* Hierarchical 
 
 ### K-Means Clustering
 
@@ -60,6 +58,9 @@ Possible stopping criteria:
 * No change in cluster centers from one iteration to the next
 * RSS (residual sum of squares) falls below a threshold
 * Decrease in RSS falls below a threshold (RSS begins to decrease more slowly, approaching convergence)
+
+Limitations of K-Means:
+* Has trouble with non-spherical clusters or clusters with different densities
 
 ### Hierarchical Agglomerative Clustering
 
