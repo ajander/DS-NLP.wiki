@@ -95,6 +95,15 @@ Algorithm:
 
 ![Core, border, and noise points](https://i.imgur.com/phko0ix.png)
 
+Methods for choosing __eps__ and __min_samples__:
+* k-dist:
+  * Compute k<sup>th</sup> nearest neighbor distance (k-dist) for all data points for some value of k
+  * Plot them in increasing k-dist order
+  * Find the k-dist at which a sharp change occurs. Use this for __eps__ and use k for __min_samples__
+* Grid search:
+  * Repeat DBSCAN clustering with different choices of __eps__ and __min_samples__
+  * Select the values that result in a suitable number and size of clusters
+
 ### Visualizing and Evaluating Clusters
 
 * Internal criteria
