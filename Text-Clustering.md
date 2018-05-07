@@ -47,8 +47,8 @@ Once an algorithm has been selected:
   * Euclidean: L<sub>1</sub> norm, L<sub>2</sub> norm
   * Non-Euclidean: Jaccard distance, cosine distance, edit distance
 * Perform dimensionality reduction before clustering?
-  * e.g., PCA, NMF, LSI
-  * Reason...
+  * e.g., PCA, NMF
+  * Reduce sparse vectors with high dimensionality to more dense vectors with lower dimensionality
 * How to extract topics from clusters
 
 <img src="https://i.imgur.com/0GwbKSF.png" width="60%" caption="https://youtu.be/VZqn8HHewkY">  
