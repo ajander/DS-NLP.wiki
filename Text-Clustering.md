@@ -24,6 +24,7 @@ In text clustering, we try to group similar documents into clusters. Some possib
 * Finding topics in issue descriptions that have been categorized as "Other"
 * Finding themes in consumer complaint descriptions
 * Customer segmentation for marketing
+* Clustering genetic sequences to find genes with similar functions
 
 ### Considerations
 
