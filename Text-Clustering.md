@@ -42,7 +42,7 @@ In choosing an algorithm:
 Once an algorithm has been selected:
 * Choosing the number of clusters, for algorithms that require it as a parameter
   * An "elbow" method is often suggested but can be problematic to implement (see image below).
-  * Often, the choice is based on subjective evaluation of results for different choices of cluster number.
+  * Often, the choice of number of clusters is based on subjective comparative evaluation of results.
 * Choosing a distance measure
   * Euclidean: L<sub>1</sub> norm, L<sub>2</sub> norm
   * Non-Euclidean: Jaccard distance, cosine distance, edit distance
