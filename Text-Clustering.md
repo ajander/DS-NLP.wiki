@@ -12,7 +12,7 @@
 
 Clustering is an application of unsupervised learning. The goal is to discover structure in the dataset, rather than to  predict an answer or outcome. Success = the user finds the clusters to be meaningful and useful.
 
-Terminology
+**Terminology**
 
 * Document: An individual sample of text. For example, a tweet, a news article, a consumer complaint.
 * Tokens: The units of which a document is composed. Usually token = word.
@@ -40,9 +40,7 @@ In choosing an algorithm:
 
 Once an algorithm has been selected:
 * Choosing the number of clusters, for algorithms that require it as a parameter
-  * A "knee" method is often suggested but can be problematic to implement.
-
-From https://youtu.be/VZqn8HHewkY
+  * An "elbow" method is often suggested but can be problematic to implement (see image below).
   * Often, the choice is based on subjective evaluation of results for different choices of cluster number.
 * Choosing a distance measure
   * Euclidean: L<sub>1</sub> norm, L<sub>2</sub> norm
@@ -52,6 +50,7 @@ From https://youtu.be/VZqn8HHewkY
   * Reason...
 * How to extract topics from clusters
 
+<img src="https://i.imgur.com/0GwbKSF.png" width="60%" caption="https://youtu.be/VZqn8HHewkY">  
 
 ### K-Means Clustering
 
@@ -79,7 +78,6 @@ Algorithm:
 5. Retrieve clusters from the desired level of the dendrogram.
 
 ![agglomerative clustering](https://i.imgur.com/7n4yczC.png)
-From https://towardsdatascience.com/unsupervised-learning-and-data-clustering-eeecb78b422a
 
 How to define distance between clusters: Linkage
 * Single, complete, average, ...
@@ -111,11 +109,12 @@ Methods for choosing __eps__ and __min_samples__:
 
 ### Visualizing and Evaluating Clusters
 
-* Internal criteria
-  * High intra-cluster similarity and low inter-cluster similarity
-* External criteria
-  * Purity
-  * Normalized mutual information
+* Qualitative/subjective
+  * Sensible topics
+  * Reasonable distribution of documents across topics
+* Quantitative
+  * Silhouette score: A measure of how close each point in one cluster is to points in the neighboring clusters (ranges from -1 to 1, higher = better)
+  * Calinski-Harabaz index: Basically, a ratio of between-cluster dispersion to within-cluster dispersion (higher = better)
 
 ### Resources
 
