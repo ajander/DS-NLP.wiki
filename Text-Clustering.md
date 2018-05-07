@@ -1,14 +1,16 @@
-## Text Clustering
+# Text Clustering
 
-### Outline
+## Outline
 
 * Overview
 * Considerations
-* Clustering Algorithms: K-Means, Agglomerative, DBSCAN
+* K-Means Clustering 
+* Agglomerative Clustering
+* DBSCAN Clustering
 * Visualizing and Evaluating Clusters
 * Resources
 
-### Overview
+## Overview
 
 Clustering is an application of unsupervised learning. The goal is to discover structure in the dataset, rather than to  predict an answer or outcome. Clustering is successful if the user finds the clusters to be meaningful and useful.
 
@@ -26,7 +28,7 @@ In text clustering, we try to group similar documents into clusters. Some possib
 * Customer segmentation for marketing
 * Clustering genetic sequences to find genes with similar functions
 
-### Considerations
+## Considerations
 
 In choosing an algorithm:
 * What is the expected structure of the data?
@@ -53,7 +55,7 @@ Once an algorithm has been selected:
 
 <img src="https://i.imgur.com/0GwbKSF.png" width="60%" caption="https://youtu.be/VZqn8HHewkY">  
 
-### K-Means Clustering
+## K-Means Clustering
 
 Algorithm:
 1. Randomly select k points as initial cluster centroids
@@ -63,7 +65,7 @@ Algorithm:
 
 [Visualization of the algorithm](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html)
 
-### Hierarchical Agglomerative Clustering
+## Hierarchical Agglomerative Clustering
 
 Algorithm:
 1. Initially, define each point as a cluster
@@ -78,7 +80,7 @@ How to define distance between clusters: Linkage
 
 ![linkage methods](https://i.imgur.com/HixMwxy.png)
 
-### DBSCAN
+## DBSCAN
 
 Algorithm:
 1. Label all points as core, border, or noise points based on _eps_ and _min_samples_ parameters
@@ -98,7 +100,7 @@ Methods for choosing _eps_ and _min_samples_:
   * Repeat DBSCAN clustering with different choices of _eps_ and _min_samples_
   * Select the values that result in a suitable number and size of clusters
 
-### Visualizing and Evaluating Clusters
+## Visualizing and Evaluating Clusters
 
 * Qualitative/subjective
   * Sensible topics
@@ -107,7 +109,7 @@ Methods for choosing _eps_ and _min_samples_:
   * Silhouette score: A measure of how close each point in one cluster is to points in the neighboring clusters (ranges from -1 to 1, higher = better)
   * Calinski-Harabaz index: Basically, a ratio of between-cluster dispersion to within-cluster dispersion (higher = better)
 
-### Resources
+## Resources
 
 * [Introduction to Statistical Learning, Chapter 10: Unsupervised Learning](http://www-bcf.usc.edu/~gareth/ISL/ISLR%20Seventh%20Printing.pdf)
 * [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/html/htmledition/irbook.html)
