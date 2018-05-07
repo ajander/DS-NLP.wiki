@@ -40,7 +40,9 @@ In choosing an algorithm:
 
 Once an algorithm has been selected:
 * Choosing the number of clusters, for algorithms that require it as a parameter
-  * A "knee" method is often suggested but can be [problematic to implement](https://www.google.com/search?rls=com.microsoft%3Aen-US%3AIE-Address&biw=1920&bih=934&tbm=isch&sa=1&ei=8HjvWtjzHIKyggfmtpvoBw&q=choosing+k+for+clustering&oq=choosing+k+for+clustering&gs_l=img.3...84783.87678.0.87785.25.13.0.0.0.0.433.1785.0j5j1j1j1.8.0....0...1c.1.64.img..17.5.1328...0j0i67k1j0i30k1j0i8i30k1j0i24k1.0.WONbVR5PDPg#imgrc=St7axwm28C9ogM:&spf=1525643646210).
+  * A "knee" method is often suggested but can be problematic to implement.
+
+From https://youtu.be/VZqn8HHewkY
   * Often, the choice is based on subjective evaluation of results for different choices of cluster number.
 * Choosing a distance measure
   * Euclidean: L<sub>1</sub> norm, L<sub>2</sub> norm
@@ -74,9 +76,10 @@ Algorithm:
 2. Compute the proximity between clusters
 3. Merge the two closest clusters
 4. Repeat steps 2 and 3 until only one cluster remains
-5. Retrieve clusters from the desired level of the [dendrogram](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXJ3194AmH40%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXJ3194AmH40&docid=q3XGWbJ4avq0rM&tbnid=oSx9yxnx5DUgIM%3A&vet=1&w=1280&h=720&bih=934&biw=1920&ved=0ahUKEwiJxsyUs-_aAhUIVN8KHd9jBXMQMwhfKBgwGA&iact=c&ictx=1). 
+5. Retrieve clusters from the desired level of the dendrogram.
 
 ![agglomerative clustering](https://i.imgur.com/7n4yczC.png)
+From https://towardsdatascience.com/unsupervised-learning-and-data-clustering-eeecb78b422a
 
 How to define distance between clusters: Linkage
 * Single, complete, average, ...
