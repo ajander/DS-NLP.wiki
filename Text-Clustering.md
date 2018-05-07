@@ -32,7 +32,7 @@ In choosing an algorithm:
 * What is the expected structure of the data?
   * Flat vs. hierarchical
   * Clusters defined by shape/size, density, connectivity, ...
-  * [Different algorithms work better for different structures](http://scikit-learn.org/stable/modules/clustering.html#overview-of-clustering-methods)
+  * [Different algorithms work better for different cluster types](http://scikit-learn.org/stable/modules/clustering.html#overview-of-clustering-methods)
 * Complete or partial clustering
   * Should all documents be assigned to a cluster, or might there be outliers that should be left unassigned?
 * Hard or soft clustering
