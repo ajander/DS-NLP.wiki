@@ -60,7 +60,7 @@ Possible stopping criteria:
 * Decrease in RSS falls below a threshold (RSS begins to decrease more slowly, approaching convergence)
 
 Limitations of K-Means:
-* Has trouble with non-spherical clusters or clusters with different densities
+* Has trouble with non-spherical clusters or clusters with very different sizes/densities
 
 ### Hierarchical Agglomerative Clustering
 
