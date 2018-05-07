@@ -70,14 +70,23 @@ Disadvantages: Has trouble with non-spherical clusters or clusters with very dif
 ### Hierarchical Agglomerative Clustering
 
 Procedure:
-* Start with each point in its own cluster
-* Merge the two "closest" clusters
-* Repeat
-
-This results in a [dendrogram](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXJ3194AmH40%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXJ3194AmH40&docid=q3XGWbJ4avq0rM&tbnid=oSx9yxnx5DUgIM%3A&vet=1&w=1280&h=720&bih=934&biw=1920&ved=0ahUKEwiJxsyUs-_aAhUIVN8KHd9jBXMQMwhfKBgwGA&iact=c&ictx=1). Later, decide where to cut the dendrogram.
+1. Initially, define each point as a cluster
+2. Compute the proximity between clusters
+3. Merge the two closest clusters
+4. Repeat steps 2 and 3 until only one cluster remains
+5. Retrieve clusters from the desired level of the [dendrogram](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXJ3194AmH40%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXJ3194AmH40&docid=q3XGWbJ4avq0rM&tbnid=oSx9yxnx5DUgIM%3A&vet=1&w=1280&h=720&bih=934&biw=1920&ved=0ahUKEwiJxsyUs-_aAhUIVN8KHd9jBXMQMwhfKBgwGA&iact=c&ictx=1). 
 
 How to define distance between clusters: Linkage
 * Single, complete, average, ...
+
+Code implementation of agglomerative clustering on documents preprocessed into tfidf array:
+
+
+Advantages and disadvantages: ...
+
+### DBSCAN
+
+
 
 ### Visualizing and Evaluating Clusters
 
