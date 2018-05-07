@@ -12,8 +12,18 @@
 
 Clustering is an application of unsupervised learning. The goal is to discover structure in the dataset, rather than to  predict an answer or outcome.
 
-**Vocabulary**
-* 
+Terminology
+
+* Document: An individual sample of text. For example, a tweet, a news article, a consumer complaint.
+* Tokens: The units of which a document is composed. Usually token = word.
+* Corpus: A collection of documents.
+* Vocabulary: The collection of tokens that appear in the corpus.
+
+In text clustering, we try to group similar documents into clusters. Some possible applications:
+
+* Finding topics in issue descriptions that have been categorized as "Other"
+* Finding themes in consumer complaint descriptions
+* Customer segmentation for marketing
 
 ### Applications of Text Clustering
 
