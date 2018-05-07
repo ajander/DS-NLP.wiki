@@ -59,7 +59,10 @@ Possible stopping criteria:
 * RSS (residual sum of squares) falls below a threshold
 * Decrease in RSS falls below a threshold (RSS begins to decrease more slowly, approaching convergence)
 
-Limitations of K-Means:
+Advantages:
+* Simple and relatively efficient
+
+Disadvantages: 
 * Has trouble with non-spherical clusters or clusters with very different sizes/densities
 
 ### Hierarchical Agglomerative Clustering
