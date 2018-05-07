@@ -63,9 +63,6 @@ Algorithm:
 
 [Visualization of the algorithm](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html)
 
-Code implementation of k-means on documents preprocessed into tfidf array:
-
-
 Advantages: Simple and relatively efficient  
 Disadvantages: Has trouble with non-spherical clusters or clusters with very different sizes/densities
 
@@ -81,12 +78,10 @@ Algorithm:
 ![agglomerative clustering](https://i.imgur.com/7n4yczC.png)
 
 How to define distance between clusters: Linkage
-* Single, complete, average, ...
 
-Code implementation of agglomerative clustering on documents preprocessed into tfidf array:
+![linkage methods](https://i.imgur.com/HixMwxy.png)
 
-
-Advantages and disadvantages: ...
+Advantages and disadvantages of agglomerative clustering: ...
 
 ### DBSCAN
 
@@ -107,6 +102,8 @@ Methods for choosing _eps_ and _min_samples_:
 * Grid search:
   * Repeat DBSCAN clustering with different choices of _eps_ and _min_samples_
   * Select the values that result in a suitable number and size of clusters
+
+Advantages and disadvantages of DBSCAN clustering:
 
 ### Visualizing and Evaluating Clusters
 
