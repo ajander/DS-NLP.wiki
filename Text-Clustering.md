@@ -63,9 +63,6 @@ Algorithm:
 
 [Visualization of the algorithm](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html)
 
-Advantages: Simple and relatively efficient  
-Disadvantages: Has trouble with non-spherical clusters or clusters with very different sizes/densities
-
 ### Hierarchical Agglomerative Clustering
 
 Algorithm:
@@ -80,8 +77,6 @@ Algorithm:
 How to define distance between clusters: Linkage
 
 ![linkage methods](https://i.imgur.com/HixMwxy.png)
-
-Advantages and disadvantages of agglomerative clustering: ...
 
 ### DBSCAN
 
@@ -102,8 +97,6 @@ Methods for choosing _eps_ and _min_samples_:
 * Grid search:
   * Repeat DBSCAN clustering with different choices of _eps_ and _min_samples_
   * Select the values that result in a suitable number and size of clusters
-
-Advantages and disadvantages of DBSCAN clustering:
 
 ### Visualizing and Evaluating Clusters
 
