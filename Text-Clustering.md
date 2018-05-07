@@ -40,24 +40,25 @@ In text clustering, we try to group similar documents into clusters. Some possib
   * Hard clustering: Each document belongs to only one cluster
   * Soft clustering: Each document is represented by a distribution over clusters
 * How to extract topics from each cluster
-  * 
-* Connectivity, density-based, ...
+* What is the expected structure of the data?
+  * Flat vs. hierarchical
+  * Clusters defined by shape/size, density, connectivity, ...
+* Perform dimensionality reduction before clustering?
+  * e.g., PCA, NMF, LSI
+  * Reason...
 
 ### K-Means Clustering
 
-[YouTube animation of k-means clustering](https://youtu.be/5I3Ei69I40s)  
-[Visualizing k-means clustering](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html) - Importance of choosing number of clusters, impact of random initializations of cluster centers
+K-Means Algorithm:
+1. Randomly select __k__ points as initial cluster centroids
+2. Form clusters by assigning each data point to the closest cluster center
+3. Recompute the cluster centroids based on the points in the cluster
+4. Repeat steps 2 and 3 until the centroids no longer change
 
-Need to decide apriori how many clusters you want.
-* One way to do this is do fixed number of iterations for various choices of k. Look at RSSmin for each k and find "knee".
+[Visualization of the algorithm](http://stanford.edu/class/ee103/visualizations/kmeans/kmeans.html)
 
-Objective: Minimize average squared distance between points and cluster centers (centroids). Assumes input vectors are length-normalized.
+Code implementation of k-means on documents preprocessed into tfidf array:
 
-Possible stopping criteria:
-* Fixed number of iterations
-* No change in cluster centers from one iteration to the next
-* RSS (residual sum of squares) falls below a threshold
-* Decrease in RSS falls below a threshold (RSS begins to decrease more slowly, approaching convergence)
 
 Advantages: Simple and relatively efficient  
 Disadvantages: Has trouble with non-spherical clusters or clusters with very different sizes/densities
