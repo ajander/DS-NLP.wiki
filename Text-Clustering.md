@@ -10,7 +10,10 @@
 
 ### Overview
 
-Unsupervised. Trying to discover structure in the dataset, vs. predicting a right/wrong answer.
+Clustering is an application of unsupervised learning. The goal is to discover structure in the dataset, rather than to  predict an answer or outcome.
+
+**Vocabulary**
+* 
 
 ### Applications of Text Clustering
 
