@@ -1,5 +1,6 @@
 **Worth a Re-Read From Time to Time**
 * [Hidden Technical Debt in Machine Learning Solutions](https://pdfs.semanticscholar.org/1eb1/31a34fbb508a9dd8b646950c65901d6f1a5b.pdf)
+* [Google Machine Learning Guides](https://developers.google.com/machine-learning/guides/)
 
 **Blogs/Videos/Tutorials**
 * [colah's blog](http://colah.github.io/)
