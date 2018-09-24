@@ -17,6 +17,12 @@
 
 **Reading List**
 
+Found 9/24/2018:
+* [Last Words Computational Linguistics and Deep Learning](http://www.aclweb.org/anthology/J15-4006)
+* [Learning to Understand Phrases by Embedding the Dictionary](http://aclweb.org/anthology/Q16-1002)
+* [PriPeARL: A Framework for Privacy-Preserving Analytics and Reporting at LinkedIn](https://arxiv.org/pdf/1809.07754v1.pdf)
+* [SUBSAMPLING MCMC - AN INTRODUCTION FOR THE SURVEY STATISTICIAN](https://arxiv.org/pdf/1807.08409v4.pdf)
+
 [Evaluating Entity Linking with Wikipedia](https://ac.els-cdn.com/S0004370212000446/1-s2.0-S0004370212000446-main.pdf?_tid=aa90d293-8060-46c8-9888-63b5d7cc9a0d&acdnat=1525121523_abb73007ff2ff32f219dbe5e0f0491b5) 2013.  
 Ben Hachey, Will Radford, Joel Nothman, Matthew Honnibal, James R. Curran. 
 
