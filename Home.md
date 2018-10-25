@@ -17,6 +17,11 @@
 
 **Reading List**
 
+Found 10/25/2018:
+* [MMLSpark: Unifying Machine Learning Ecosystems at Massive Scales](https://arxiv.org/pdf/1810.08744v1.pdf)
+* [CONTEXTUAL TOPIC MODELING FOR DIALOG SYSTEMS](https://arxiv.org/pdf/1810.08135v2.pdf)
+* [Semantic Parsing for Task Oriented Dialog using Hierarchical Representations](https://arxiv.org/pdf/1810.07942v1.pdf)
+
 Found 9/24/2018:
 * [Last Words Computational Linguistics and Deep Learning](http://www.aclweb.org/anthology/J15-4006)
 * [Learning to Understand Phrases by Embedding the Dictionary](http://aclweb.org/anthology/Q16-1002)
