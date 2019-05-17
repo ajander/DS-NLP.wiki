@@ -14,6 +14,7 @@
   * [Deploying Python Machine Learning Models to an API with Flask](https://unsupervisedpandas.com/python/deploying-machine-learning-models/)
 * [Deep Spelling](https://machinelearnings.co/deep-spelling-9ffef96a24f6) - correct OCR mistakes in SentAnalysis project
   * Try de-noising autoencoder for this
+* [Publications - Google AI](https://ai.google/research/pubs/)
 
 **Reading List**
 
@@ -21,6 +22,8 @@ Found 5/17/2019:
 * [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf?fbclid=IwAR3FQiWQzP7stmPWZ4kzrGmiUaN81UpiNeq4GWthrxmwgX0B9f1CvuXJC2E) - well-known paper, good to review - Google AI Language
 * [RelExt: Relation Extraction using Deep Learning approaches for Cybersecurity Knowledge Graph Improvement](https://arxiv.org/pdf/1905.02497v2.pdf) - two authors from LPS, Maryland :)
 * [Document Embedding with Paragraph Vectors](https://arxiv.org/pdf/1507.07998.pdf) - Foundational paper, good  to re-read - Google
+* [BERT Rediscovers the Classical NLP Pipeline](https://ai.google/research/pubs/pub48153) - Google AI, 2019
+* [Character-Level Language Modeling with Deeper Self-Attention](https://ai.google/research/pubs/pub47866) - Google AI, 2019
 
 Found 10/25/2018:
 * [MMLSpark: Unifying Machine Learning Ecosystems at Massive Scales](https://arxiv.org/pdf/1810.08744v1.pdf)
