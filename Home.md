@@ -20,6 +20,7 @@
 Found 5/17/2019:
 * [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805.pdf?fbclid=IwAR3FQiWQzP7stmPWZ4kzrGmiUaN81UpiNeq4GWthrxmwgX0B9f1CvuXJC2E) - well-known paper, good to review - Google AI Language
 * [RelExt: Relation Extraction using Deep Learning approaches for Cybersecurity Knowledge Graph Improvement](https://arxiv.org/pdf/1905.02497v2.pdf) - two authors from LPS, Maryland :)
+* [Document Embedding with Paragraph Vectors](https://arxiv.org/pdf/1507.07998.pdf) - Foundational paper, good  to re-read - Google
 
 Found 10/25/2018:
 * [MMLSpark: Unifying Machine Learning Ecosystems at Massive Scales](https://arxiv.org/pdf/1810.08744v1.pdf)
