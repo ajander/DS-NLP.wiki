@@ -3,6 +3,7 @@
 * [Google Machine Learning Guides](https://developers.google.com/machine-learning/guides/)
 
 **Blogs/Videos/Tutorials**
+* [Stop using word2vec](https://multithreaded.stitchfix.com/blog/2017/10/18/stop-using-word2vec/) - Interesting post from Stitchfix blog
 * [colah's blog](http://colah.github.io/)
 * [Andrej Karpathy blog](http://karpathy.github.io/) - Now on Medium instead, mostly.
   * The Unreasonable Effectiveness of Recurrent Neural Networks
